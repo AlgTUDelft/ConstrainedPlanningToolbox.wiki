@@ -10,6 +10,8 @@ The column generation algorithm is a conditional preallocation method which has 
 
 **Supported constraints:** budget, instantaneous
 
+**Number of agents:** n
+
 **Parameters:** tolerance which is used to determine whether the dual prices of the linear program have converged
 
 **Solution returned:** probability distribution over deterministic policies
@@ -26,6 +28,8 @@ The linear program for Constrained MDPs defines a stochastic policy which repres
 
 **Supported constraints:** budget, instantaneous
 
+**Number of agents:** n
+
 **Parameters:** none
 
 **Solution returned:** stochastic policy
@@ -40,6 +44,8 @@ The deterministic preallocation algorithm in the toolbox uses the same linear pr
 **Class:** algorithms.mdp.deterministicpreallocation.DPFiniteHorizon
 
 **Supported constraints:** budget, instantaneous
+
+**Number of agents:** n
 
 **Parameters:** none
 
@@ -56,6 +62,8 @@ The dynamic constraint relaxation algorithm proposed by De Nijs et al. (2017) is
 **Class:** algorithms.mdp.dynamicrelaxation.DynamicRelaxation
 
 **Supported constraints:** budget, instantaneous
+
+**Number of agents:** n
 
 **Parameters:** tolerance on constraint violation probability (alpha), factor used for constraint relaxation (beta)
 
@@ -74,6 +82,8 @@ The Column Generation algorithm for Constrained POMDPs (CGCP) proposed by Walrav
 
 **Supported constraints:** budget
 
+**Number of agents:** n
+
 **Parameters:** tolerance which is used to determine whether the dual prices of the linear program have converged, time limit subproblem solver, amount of time by which time limit subproblem solver is increased upon convergence, minimum number of iterations required with an objective increase before increasing time limit subproblem solver
 
 **Solution returned:** probability distribution over deterministic policies
@@ -87,6 +97,8 @@ The Constrained Approximate Linear Programming (CALP) algorithm by Poupart et al
 **Class:** algorithms.pomdp.calp.FiniteCALP
 
 **Supported constraints:** budget
+
+**Number of agents:** 1
 
 **Parameters:** maximum number of new beliefs added in an iteration, maximum number of iterations, tolerance on reachability probability for the belief search
 
