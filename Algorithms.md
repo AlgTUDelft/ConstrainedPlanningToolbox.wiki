@@ -17,6 +17,15 @@ The column generation algorithm is a conditional preallocation method which has 
 
 ## CMDP linear program
 
+The linear program for Constrained MDPs defines a stochastic policy which represents a conditional preallocation. The algorithm itself only initializes the linear program, and derives the stochastic policy from the solution after solving the linear program. More information about linear programs for Constrained MDPs can be found in a book by Altman (1999).
+
+**Class:** algorithms.mdp.constrainedmdp.ConstrainedMDPFiniteHorizon
+
+**Supported constraints:** budget, instantaneous
+
+**Parameters:** none
+
+
 ## Deterministic preallocation
 
 ## Dynamic relaxation
@@ -32,4 +41,4 @@ explain input and output
 
 # References
 * Yost, K. A., & Washburn, A. R. (2000). The LP/POMDP Marriage: Optimization with Imperfect Information. Naval Research Logistics, 47(8), 607–619.
-
+* Altman, E. (1999). Constrained Markov Decision Processes. CRC Press.
