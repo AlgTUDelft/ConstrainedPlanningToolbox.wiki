@@ -1,1 +1,1 @@
-footer text
+The ConstrainedPlanningToolbox has been developed at Delft University of Technology. For more information please contact **email**.
