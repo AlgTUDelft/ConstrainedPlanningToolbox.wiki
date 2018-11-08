@@ -1,1 +1,1 @@
-The ConstrainedPlanningToolbox has been developed at Delft University of Technology, The Netherlands. Please contact **email** for feature requests, bug reports or any other inquiries related to the toolbox.
+The ConstrainedPlanningToolbox has been developed at Delft University of Technology, The Netherlands. For more information please visit [our website](http://alg.ewi.tudelft.nl).
