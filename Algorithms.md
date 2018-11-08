@@ -1,7 +1,10 @@
 The toolbox provides a collection of algorithms for Markov Decision Processes and Partially Observable Markov Decision Processes with resource constraints. On this page we provide an overview of the high-level architecture of the algorithms, and we provide specific information about the algorithms that have been implemented.
 
 # Markov Decision Processes
-explain input and output
+Algorithms for Markov Decision Processes with constraints implement the CMDPAlgorithmFiniteHorizon interface. This interface provides a general skeleton which ensures that the input and output format of the algorithms is consistent. Each algorithm takes a CMDPInstance object as an input, and returns an array with an MDPSolutionFinite object for each agent. This structure is depicted in the figure below.
+
+add figure
+
 
 ## Column generation
 The column generation algorithm is a conditional preallocation method which has been introduced by Yost and Washburn (2000). The algorithm iteratively generates policies and adds the corresponding columns to a linear program. The algorithm derives a probability distribution over deterministic policies using this linear program, which it eventually returns as a solution.
@@ -73,7 +76,9 @@ The dynamic constraint relaxation algorithm proposed by De Nijs et al. (2017) is
 
 
 # Partially Observable Markov Decision Processes
-explain input and output
+Algorithms for Partially Observable Markov Decision Processes with constraints implement the CPOMDPAlgorithmFiniteHorizon interface. This interface provides a general skeleton which ensures that the input and output format of the algorithms is consistent. Each algorithm takes a CPOMDPInstance object as an input, and returns an array with a POMDPSolutionFinite object for each agent. This structure is depicted in the figure below.
+
+add figure
 
 ## CGCP
 The Column Generation algorithm for Constrained POMDPs (CGCP) proposed by Walraven and Spaan (2018) enhances the scalability of the original column generation algorithm by integrating tailored approximate POMDP algorithms. The algorithm uses point-based value iteration to generate the policies, and these policies are converted to a finite state controller before the corresponding column is added to the linear program. Similar to the MDP variant of the algorithm, which we discussed above, CGCP derives a probability distribution over policies from the linear program, which it returns as a solution.
