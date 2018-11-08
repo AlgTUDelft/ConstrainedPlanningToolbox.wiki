@@ -4,7 +4,13 @@ The toolbox provides a collection of algorithms for Markov Decision Processes an
 explain input and output
 
 ## Column generation
-The column generation algorithm in the class `algorithms.mdp.colgen.ColGenFiniteHorizon` is a conditional preallocation method which has been introduced by Yost and Washburn (2000). The algorithm iteratively generates policies and adds the corresponding columns to a linear program. This linear program is used to derive a probability distribution over policies, and therefore the solution returned by the algorithm is a probability distribution over deterministic policies. The algorithm supports budget constraints and instantaneous constraints.
+The column generation algorithm is a conditional preallocation method which has been introduced by Yost and Washburn (2000). The algorithm iteratively generates policies and adds the corresponding columns to a linear program. The algorithm derives a probability distribution over deterministic policies using this linear program, which it eventually returns as a solution.
+
+**Class:** algorithms.mdp.colgen.ColGenFiniteHorizon
+
+**Supported constraints:** budget, instantaneous
+
+**Parameters:** tolerance which is used to determine whether the dual prices of the linear program have converged
 
 
 
