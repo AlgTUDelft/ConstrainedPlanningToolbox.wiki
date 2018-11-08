@@ -28,9 +28,9 @@ The linear program for Constrained MDPs defines a stochastic policy which repres
 
 ## Deterministic preallocation
 
-The deterministic preallocation algorithm in the toolbox uses the same linear program as discussed above, except that it introduces additional binary variables to enforce that resource limits are never violated. Similar variables have been used in algorithms by Wu and Durfee (2010) and De Nijs et al. (2018).
+The deterministic preallocation algorithm in the toolbox uses the same linear program as discussed above, except that it introduces additional binary variables to enforce that resource constraints are never violated. Similar variables have been used in algorithms by Wu and Durfee (2010) and De Nijs et al. (2018).
 
-**Class:** algorithms.mdp.constrainedmdp.DPFiniteHorizon
+**Class:** algorithms.mdp.deterministicpreallocation.DPFiniteHorizon
 
 **Supported constraints:** budget, instantaneous
 
@@ -38,6 +38,14 @@ The deterministic preallocation algorithm in the toolbox uses the same linear pr
 
 
 ## Dynamic relaxation
+
+The dynamic constraint relaxation algorithm proposed by De Nijs et al. (2017) is a hybrid algorithm that bridges the gap between conditional preallocation methods and deterministic preallocation methods. Rather than enforcing that resource constraints are respected at all times, the algorithm computes a solution for which the (empirical) resource constraint violation probability is bounded by a given parameter alpha. 
+
+**Class:** algorithms.mdp.dynamicrelaxation.DynamicRelaxation
+
+**Supported constraints:** budget, instantaneous
+
+**Parameters:** tolerance on constraint violation probability (alpha), factor used for constraint relaxation (beta)
 
 
 # Partially Observable Markov Decision Processes
@@ -53,3 +61,4 @@ explain input and output
 * Altman, E. (1999). Constrained Markov Decision Processes. CRC Press.
 * Wu, J., & Durfee, E. H. (2010). Resource-Driven Mission-Phasing Techniques for Constrained Agents in Stochastic Environments. Journal of Artificial Intelligence Research, 38, 415–473.
 * De Nijs, F., Spaan, M. T. J., & De Weerdt, M. M. (2018). Preallocation and Planning under Stochastic Resource Constraints. In Proceedings of the 32nd AAAI Conference on Artificial Intelligence (pp. 4662–4669).
+* De Nijs, F., Walraven, E., De Weerdt, M. M., & Spaan, M. T. J. (2017). Bounding the Probability of Resource Constraint Violations in Multi-Agent MDPs. In Proceedings of the 31st AAAI Conference on Artificial Intelligence (pp. 3562–3568).
