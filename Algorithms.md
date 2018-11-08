@@ -12,6 +12,8 @@ The column generation algorithm is a conditional preallocation method which has 
 
 **Parameters:** tolerance which is used to determine whether the dual prices of the linear program have converged
 
+**Solution returned:** probability distribution over deterministic policies
+
 
 
 
@@ -25,6 +27,8 @@ The linear program for Constrained MDPs defines a stochastic policy which repres
 
 **Parameters:** none
 
+**Solution returned:** stochastic policy
+
 
 ## Deterministic preallocation
 
@@ -36,10 +40,12 @@ The deterministic preallocation algorithm in the toolbox uses the same linear pr
 
 **Parameters:** none
 
+**Solution returned:** stochastic policy
+
 
 ## Dynamic relaxation
 
-The dynamic constraint relaxation algorithm proposed by De Nijs et al. (2017) is a hybrid algorithm that bridges the gap between conditional preallocation methods and deterministic preallocation methods. Rather than enforcing that resource constraints are respected at all times, the algorithm computes a solution for which the (empirical) resource constraint violation probability is bounded by a given parameter alpha. 
+The dynamic constraint relaxation algorithm proposed by De Nijs et al. (2017) is a hybrid algorithm that bridges the gap between conditional preallocation methods and deterministic preallocation methods. Rather than enforcing that resource constraints are respected at all times, the algorithm computes a solution for which the resource constraint violation probability is (empirically) bounded by a given parameter alpha. The algorithm uses either Column Generation or the CMDP linear program as a subroutine, which have been discussed above.
 
 **Class:** algorithms.mdp.dynamicrelaxation.DynamicRelaxation
 
@@ -47,13 +53,34 @@ The dynamic constraint relaxation algorithm proposed by De Nijs et al. (2017) is
 
 **Parameters:** tolerance on constraint violation probability (alpha), factor used for constraint relaxation (beta)
 
+**Solution returned:** probability distribution over deterministic policies (with column generation), stochastic policy (with CMDP linear program)
+
 
 # Partially Observable Markov Decision Processes
 explain input and output
 
 ## CGCP
+The Column Generation algorithm for Constrained POMDPs (CGCP) proposed by Walraven and Spaan (2018) enhances the scalability of the original column generation algorithm by integrating tailored approximate POMDP algorithms. The algorithm uses point-based value iteration to generate the policies, and these policies are converted to a finite state controller before the corresponding column is added to the linear program. Similar to the MDP variant of the algorithm, which we discussed above, CGCP derives a probability distribution over policies from the linear program, which it returns as a solution.
+
+**Class:** algorithms.pomdp.cgcp.CGCP
+
+**Supported constraints:** budget
+
+**Parameters:** tolerance which is used to determine whether the dual prices of the linear program have converged, time limit subproblem solver, amount of time by which time limit subproblem solver is increased upon convergence, minimum number of iterations required with an objective increase before increasing time limit subproblem solver
+
+**Solution returned:** probability distribution over deterministic policies
+ 
 
 ## CALP
+The Constrained Approximate Linear Programming (CALP) algorithm by Poupart et al. (2015) formulates a Constrained POMDP as a Constrained MDP defined in terms of belief states rather than states. The algorithm searches iteratively for additional beliefs, which it uses to expand the Constrained MDP model. This model is solved using the standard linear program for Constrained MDPs, as discussed above.
+
+**Class:** algorithms.pomdp.calp.FiniteCALP
+
+**Supported constraints:** budget
+
+**Parameters:** maximum number of new beliefs added in an iteration, maximum number of iterations, tolerance on reachability probability for the belief search
+
+**Solution returned:** stochastic finite state controller
 
 
 # References
@@ -62,3 +89,5 @@ explain input and output
 * Wu, J., & Durfee, E. H. (2010). Resource-Driven Mission-Phasing Techniques for Constrained Agents in Stochastic Environments. Journal of Artificial Intelligence Research, 38, 415–473.
 * De Nijs, F., Spaan, M. T. J., & De Weerdt, M. M. (2018). Preallocation and Planning under Stochastic Resource Constraints. In Proceedings of the 32nd AAAI Conference on Artificial Intelligence (pp. 4662–4669).
 * De Nijs, F., Walraven, E., De Weerdt, M. M., & Spaan, M. T. J. (2017). Bounding the Probability of Resource Constraint Violations in Multi-Agent MDPs. In Proceedings of the 31st AAAI Conference on Artificial Intelligence (pp. 3562–3568).
+* Walraven, E., & Spaan, M. T. J. (2018). Column Generation Algorithms for Constrained POMDPs. Journal of Artificial Intelligence Research, 62, 489–533.
+* Poupart, P., Malhotra, A., Pei, P., Kim, K.E., Goh, B., & Bowling, M. (2015). Approximate Linear Programming for Constrained Partially Observable Markov Decision Processes. In Proceedings of the 29th AAAI Conference on Artificial Intelligence (pp. 3342–3348).
