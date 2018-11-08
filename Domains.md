@@ -6,7 +6,7 @@ describe notion of problem instance in the code
 
 
 # Domain descriptions
-Several domains have been integrated in the toolbox already. A brief description of the domains is provided below, including references to the literature where the domain has been used.
+Several domains have been integrated in the toolbox already. A brief description of the domains is provided below, including references to the literature which either uses or describes the domain.
 
 ## Online advertising
 todo
