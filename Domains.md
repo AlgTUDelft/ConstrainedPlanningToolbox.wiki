@@ -23,3 +23,5 @@ todo
 ## Condition-based maintenance
 todo
 
+# Define your own domain
+explain how new domain can be used
