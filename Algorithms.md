@@ -14,6 +14,7 @@ The column generation algorithm is a conditional preallocation method which has 
 
 **Solution returned:** probability distribution over deterministic policies
 
+**Literature:** Yost, K. A., & Washburn, A. R. (2000). The LP/POMDP Marriage: Optimization with Imperfect Information. Naval Research Logistics, 47(8), 607–619.
 
 
 
@@ -29,6 +30,8 @@ The linear program for Constrained MDPs defines a stochastic policy which repres
 
 **Solution returned:** stochastic policy
 
+**Literature:** Altman, E. (1999). Constrained Markov Decision Processes. CRC Press.
+
 
 ## Deterministic preallocation
 
@@ -42,6 +45,9 @@ The deterministic preallocation algorithm in the toolbox uses the same linear pr
 
 **Solution returned:** stochastic policy
 
+**Literature:** Wu, J., & Durfee, E. H. (2010). Resource-Driven Mission-Phasing Techniques for Constrained Agents in Stochastic Environments. Journal of Artificial Intelligence Research, 38, 415–473.<br><br>De Nijs, F., Spaan, M. T. J., & De Weerdt, M. M. (2018). Preallocation and Planning under Stochastic Resource Constraints. In Proceedings of the 32nd AAAI Conference on Artificial Intelligence (pp. 4662–4669).
+
+
 
 ## Dynamic relaxation
 
@@ -54,6 +60,8 @@ The dynamic constraint relaxation algorithm proposed by De Nijs et al. (2017) is
 **Parameters:** tolerance on constraint violation probability (alpha), factor used for constraint relaxation (beta)
 
 **Solution returned:** probability distribution over deterministic policies (with column generation), stochastic policy (with CMDP linear program)
+
+**Literature:** De Nijs, F., Walraven, E., De Weerdt, M. M., & Spaan, M. T. J. (2017). Bounding the Probability of Resource Constraint Violations in Multi-Agent MDPs. In Proceedings of the 31st AAAI Conference on Artificial Intelligence (pp. 3562–3568).
 
 
 # Partially Observable Markov Decision Processes
@@ -69,6 +77,8 @@ The Column Generation algorithm for Constrained POMDPs (CGCP) proposed by Walrav
 **Parameters:** tolerance which is used to determine whether the dual prices of the linear program have converged, time limit subproblem solver, amount of time by which time limit subproblem solver is increased upon convergence, minimum number of iterations required with an objective increase before increasing time limit subproblem solver
 
 **Solution returned:** probability distribution over deterministic policies
+
+**Literature:** Walraven, E., & Spaan, M. T. J. (2018). Column Generation Algorithms for Constrained POMDPs. Journal of Artificial Intelligence Research, 62, 489–533.
  
 
 ## CALP
@@ -82,12 +92,4 @@ The Constrained Approximate Linear Programming (CALP) algorithm by Poupart et al
 
 **Solution returned:** stochastic finite state controller
 
-
-# References
-* Yost, K. A., & Washburn, A. R. (2000). The LP/POMDP Marriage: Optimization with Imperfect Information. Naval Research Logistics, 47(8), 607–619.
-* Altman, E. (1999). Constrained Markov Decision Processes. CRC Press.
-* Wu, J., & Durfee, E. H. (2010). Resource-Driven Mission-Phasing Techniques for Constrained Agents in Stochastic Environments. Journal of Artificial Intelligence Research, 38, 415–473.
-* De Nijs, F., Spaan, M. T. J., & De Weerdt, M. M. (2018). Preallocation and Planning under Stochastic Resource Constraints. In Proceedings of the 32nd AAAI Conference on Artificial Intelligence (pp. 4662–4669).
-* De Nijs, F., Walraven, E., De Weerdt, M. M., & Spaan, M. T. J. (2017). Bounding the Probability of Resource Constraint Violations in Multi-Agent MDPs. In Proceedings of the 31st AAAI Conference on Artificial Intelligence (pp. 3562–3568).
-* Walraven, E., & Spaan, M. T. J. (2018). Column Generation Algorithms for Constrained POMDPs. Journal of Artificial Intelligence Research, 62, 489–533.
-* Poupart, P., Malhotra, A., Pei, P., Kim, K.E., Goh, B., & Bowling, M. (2015). Approximate Linear Programming for Constrained Partially Observable Markov Decision Processes. In Proceedings of the 29th AAAI Conference on Artificial Intelligence (pp. 3342–3348).
+**Literature:** Poupart, P., Malhotra, A., Pei, P., Kim, K.E., Goh, B., & Bowling, M. (2015). Approximate Linear Programming for Constrained Partially Observable Markov Decision Processes. In Proceedings of the 29th AAAI Conference on Artificial Intelligence (pp. 3342–3348).
