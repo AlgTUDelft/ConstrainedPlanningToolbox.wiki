@@ -17,3 +17,5 @@
 [How to contribute](Contributors#how-to-contribute)
 
 [Contributors](Contributors)
+
+[Contact](Contact)
