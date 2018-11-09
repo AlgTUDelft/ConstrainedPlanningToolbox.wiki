@@ -8,3 +8,7 @@ The following people have contributed to the development of this toolbox and to 
 # How to contribute
 
 describe our policy regarding new additions
+
+
+# Acknowledgments
+Erwin Walraven and Frits de Nijs were funded by distribution system operator Alliander and the Netherlands Organisation for Scientific Research (NWO).
