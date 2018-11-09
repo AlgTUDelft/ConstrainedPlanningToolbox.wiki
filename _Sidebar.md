@@ -1,7 +1,5 @@
 [Home](Home)
 
-[Getting started](Getting%20started)
-
 [Domains](Domains)
 
 [Algorithms](Algorithms)
@@ -9,6 +7,8 @@
 [Solutions](Solutions)
 
 [Simulation](Simulation)
+
+[Getting started](Getting%20started)
 
 [Examples in Java](Examples%20in%20Java)
 
