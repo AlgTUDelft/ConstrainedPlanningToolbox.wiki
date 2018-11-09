@@ -8,6 +8,8 @@ A CMDPInstance object contains a CMDP model for each agent, and it defines the t
 
 Problem instances can be obtained using a CMDPInstanceGenerator or CPOMDPInstanceGenerator by calling the `getInstance()` method, which returns the corresponding instance object. For each included domain our toolbox provide such a generator.
 
+![Instance generator](https://github.com/erwinwalraven/ConstrainedPlanningToolbox/blob/master/images/instancegenerator.png)
+
 
 # Domain descriptions
 Several domains have been integrated in the toolbox already. A brief description of the domains is provided below, including references to the literature which either uses or describes the domain.
