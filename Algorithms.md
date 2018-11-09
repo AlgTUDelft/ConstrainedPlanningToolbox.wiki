@@ -78,7 +78,7 @@ The dynamic constraint relaxation algorithm proposed by De Nijs et al. (2017) is
 # Partially Observable Markov Decision Processes
 Algorithms for Partially Observable Markov Decision Processes with constraints implement the CPOMDPAlgorithmFiniteHorizon interface. This interface provides a general skeleton which ensures that the input and output format of the algorithms is consistent. Each algorithm takes a CPOMDPInstance object as an input, and returns an array with a POMDPSolutionFinite object for each agent. This structure is depicted in the figure below. More information about instance objects is available [here](Domains), and more information about solution objects can be found [here](Solutions).
 
-add figure
+![Solve POMDP with resource constraints](https://github.com/erwinwalraven/ConstrainedPlanningToolbox/blob/master/images/algorithm_pomdp.png)
 
 ## CGCP
 The Column Generation algorithm for Constrained POMDPs (CGCP) proposed by Walraven and Spaan (2018) enhances the scalability of the original column generation algorithm by integrating tailored approximate POMDP algorithms. The algorithm uses point-based value iteration to generate the policies, and these policies are converted to a finite state controller before the corresponding column is added to the linear program. Similar to the MDP variant of the algorithm, which we discussed above, CGCP derives a probability distribution over policies from the linear program, which it returns as a solution.
