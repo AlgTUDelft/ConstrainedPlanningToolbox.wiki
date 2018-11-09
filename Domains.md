@@ -2,7 +2,11 @@ The toolbox has several built-in problem domains which can be obtained using a C
 
 
 # Problem instances
-describe notion of problem instance in the code
+A problem instance defines a constrained planning problem that can be solved by an algorithm. The toolbox provides two objects that can be used to model problem instances: CMDPInstance and CPOMDPInstance. We discuss both variants below in more detail.
+
+A CMDPInstance object contains a CMDP model for each agent, and it defines the type of resource constraints with the associated resource limits. The CPOMDPInstance object defines the same properties for planning problems with partial observability. 
+
+Problem instances can be obtained using a CMDPInstanceGenerator or CPOMDPInstanceGenerator by calling the `getInstance()` method, which returns the corresponding instance object. For each included domain our toolbox provide such a generator.
 
 
 # Domain descriptions
@@ -14,6 +18,8 @@ Online advertising involves presenting advertisements to users that browse the i
 **Model:** MDP
 
 **Type of constraints:** budget
+
+**Instance generator:** domains.advertising.AdvertisingInstanceGenerator
 
 **Literature:** Boutilier, C., & Lu, T. (2016). Budget Allocation using Weakly Coupled, Constrained Markov Decision Processes. In Proceedings of the 32nd Conference on Uncertainty in Artificial Intelligence (pp. 823–830).
 
@@ -27,6 +33,8 @@ In the Maze domain it is required to assign a limited set of tools to Mars rover
 
 **Type of constraints:** instantaneous
 
+**Instance generator:** domains.maze.MazeInstanceGenerator
+
 **Literature:** Wu, J., & Durfee, E. H. (2010). Resource-Driven Mission-Phasing Techniques for Constrained Agents in Stochastic Environments. Journal of Artificial Intelligence Research, 38, 415–473.
 
 De Nijs, F., Walraven, E., De Weerdt, M. M., & Spaan, M. T. J. (2017). Bounding the Probability of Resource Constraint Violations in Multi-Agent MDPs. In Proceedings of the 31st AAAI Conference on Artificial Intelligence (pp. 3562–3568).
@@ -35,11 +43,13 @@ De Nijs, F., Walraven, E., De Weerdt, M. M., & Spaan, M. T. J. (2017). Bounding 
 
 ## Thermostatically Controlled Loads (TCL)
 
-A Thermostatically Controlled Load (TCL) is a load in a power grid that is controlled autonomously using a thermostat. For example, heating systems in a house are controlled by a thermostat in order to ensure that the room temperature is close to a given setpoint. Since the temperature in a room decreases over time if it is cold outside, the thermostat needs to activate the heating multiple times a day to ensure that the temperature remains close to the setpoint. If there are multiple houses connected to the same power line, then the capacity limit of this line imposes constraints on the behavior of the thermostats. For example, activating all heating systems in a street at the same time may lead to more power consumption than the line can accommodate, which should be prevented at all times. In this domain each thermostat is represented by a Markov Decision Process in which the actions correspond to activating and deactivating the heating, and the states represent the room temperature.
+A Thermostatically Controlled Load (TCL) is a load in a power grid that is controlled autonomously using a thermostat. For example, heating systems in a house are controlled by a thermostat in order to ensure that the room temperature is close to a given setpoint. Since the temperature in a room decreases over time if it is cold outside, the thermostat needs to activate the heating multiple times a day to ensure that the temperature remains close to the setpoint. If there are multiple houses connected to the same power line, then the capacity limit of this line imposes constraints on the behavior of the thermostats. For example, activating all heating systems in a street at the same time may lead to more power consumption than the line can accommodate, which should be prevented at all times. In this domain each thermostat is represented by a Markov Decision Process in which the actions correspond to activating and deactivating the heating, and the states represent the room temperature. The domain comes with two versions: constant resource limits and multi-level resource limits dependent on time.
 
 **Model:** MDP
 
 **Type of constraints:** instantaneous
+
+**Instance generator:** domains.tcl.TCLInstanceGeneratorFixedLimit and domains.tcl.TCLInstanceGeneratorMultiLevel
 
 **Literature:** De Nijs, F., Spaan, M. T. J., & De Weerdt, M. M. (2015). Best-Response Planning of Thermostatically Controlled Loads under Power Constraints. In Proceedings of the 29th AAAI Conference on Artificial Intelligence (pp. 615–621).
 
@@ -53,6 +63,8 @@ The web-ad domain is based on the same principle as the online advertising domai
 **Model:** POMDP
 
 **Type of constraints:** budget
+
+**Instance generator:** domains.webad.WebAdGenerator
 
 **Literature:** Walraven, E., & Spaan, M. T. J. (2018). Column Generation Algorithms for Constrained POMDPs. Journal of Artificial Intelligence Research, 62, 489–533.
 
