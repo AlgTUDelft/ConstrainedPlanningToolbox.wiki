@@ -14,6 +14,6 @@
 
 [Examples in Python](Examples%20in%20Python)
 
-[How to contribute](How%20to%20contribute)
+[How to contribute](How%20to%20contribute#how-to-contribute)
 
 [Contributors](Contributors)
