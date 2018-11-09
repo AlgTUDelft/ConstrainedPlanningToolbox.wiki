@@ -1,5 +1,13 @@
 The toolbox provides a collection of algorithms for Markov Decision Processes and Partially Observable Markov Decision Processes with resource constraints. On this page we provide an overview of the high-level architecture of the algorithms, and we provide specific information about the algorithms that have been implemented.
 
+# Overview of algorithms
+* [Column generation](Algorithms#column-generation) (Yost and Washburn, 2000)
+* [CMDP linear program](Algorithms#cmdp-linear-program) (Altman, 1999)
+* [Deterministic preallocation](Algorithms#deterministic-preallocation) (Wu and Durfee, 2010)
+* [Dynamic relaxation](Algorithms#dynamic-relaxation) (De Nijs et al, 2017)
+* [CGCP](Algorithms#cgcp) (Walraven and Spaan, 2018)
+* [CALP](Algorithms#calp) (Poupart et al, 2015)
+
 # Markov Decision Processes
 Algorithms for Markov Decision Processes with constraints implement the CMDPAlgorithmFiniteHorizon interface. This interface provides a general skeleton which ensures that the input and output format of the algorithms is consistent. Each algorithm takes a CMDPInstance object as an input, and returns an array with an MDPSolutionFinite object for each agent. This structure is depicted in the figure below. More information about instance objects is available [here](Domains), and more information about solution objects can be found [here](Solutions).
 
