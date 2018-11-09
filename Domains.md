@@ -59,7 +59,20 @@ The web-ad domain is based on the same principle as the online advertising domai
 
 
 ## Condition-based maintenance
-todo
+
+Condition-based maintenance is a practice to reduce maintenance cost of systems for which the operating performance deteriorates stochastically over time. Rather than performing scheduled maintenance, it can be effective to perform maintenance only when sensor data and inspections indicate that maintenance is necessary. In this domain the system can be modeled as a Partially Observable Markov Decision Process, in which the state represents the current condition. Based on inspections and maintenance (the actions), the decision maker gets more information regarding the actual state of the system. If only a limited maintenance budget is available, then it is important to optimize inspection and maintenance actions in order to ensure that the system is kept in a good condition given the budget. The domain is a modified version of the bridge repair problem that can be found [here](http://pomdp.org/examples/bridge-repair.POMDP.gz). 
+
+
+**Model:** POMDP
+
+**Type of constraints:** budget
+
+**Literature:** Walraven, E., & Spaan, M. T. J. (2018). Column Generation Algorithms for Constrained POMDPs. Journal of Artificial Intelligence Research, 62, 489–533.
+
+
+
+
+
 
 # Define your own domain
 explain how new domain can be used
