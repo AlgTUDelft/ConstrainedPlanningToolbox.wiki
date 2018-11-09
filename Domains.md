@@ -81,6 +81,8 @@ Condition-based maintenance is a practice to reduce maintenance cost of systems 
 
 **Type of constraints:** budget
 
+**Instance generator:** domains.cbm.CBMGenerator
+
 **Literature:** Walraven, E., & Spaan, M. T. J. (2018). Column Generation Algorithms for Constrained POMDPs. Journal of Artificial Intelligence Research, 62, 489–533.
 
 
