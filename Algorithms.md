@@ -1,7 +1,7 @@
 The toolbox provides a collection of algorithms for Markov Decision Processes and Partially Observable Markov Decision Processes with resource constraints. On this page we provide an overview of the high-level architecture of the algorithms, and we provide specific information about the algorithms that have been implemented.
 
 # Markov Decision Processes
-Algorithms for Markov Decision Processes with constraints implement the CMDPAlgorithmFiniteHorizon interface. This interface provides a general skeleton which ensures that the input and output format of the algorithms is consistent. Each algorithm takes a CMDPInstance object as an input, and returns an array with an MDPSolutionFinite object for each agent. This structure is depicted in the figure below. More information about instance objects is available [here](Domains), and more information about solution objects can be found [here](Solutions).
+Algorithms for Markov Decision Processes with constraints implement the CMDPAlgorithmFiniteHorizon interface. This interface provides a general skeleton which ensures that the input and output format of the algorithms is consistent. Each algorithm takes a CMDPInstance object as an input, and returns an array with an MDPSolutionFinite object for each agent. This structure is depicted in the figure below. More information about instance objects is available [here](Instances and domains), and more information about solution objects can be found [here](Solutions).
 
 ![Solve MDP with resource constraints](https://github.com/erwinwalraven/ConstrainedPlanningToolbox/blob/master/images/algorithm_mdp.png)
 
