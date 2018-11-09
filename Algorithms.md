@@ -110,3 +110,7 @@ The Constrained Approximate Linear Programming (CALP) algorithm by Poupart et al
 **Solution returned:** stochastic finite state controller
 
 **Literature:** Poupart, P., Malhotra, A., Pei, P., Kim, K.E., Goh, B., & Bowling, M. (2015). Approximate Linear Programming for Constrained Partially Observable Markov Decision Processes. In Proceedings of the 29th AAAI Conference on Artificial Intelligence (pp. 3342–3348).
+
+
+# Create your own algorithm
+New algorithms can be added by creating a new package in the algorithms package. The new package should contain an implementation of the CMDPAlgorithmFiniteHorizon interface or the CPOMDPAlgorithmFiniteHorizon interface. The algorithm should retrieve relevant information about the problem domain in the `setInstance()` method, and it should return a proper solution when calling the `solve()` method. There are no additional requirements regarding the internal operation of the algorithm. It is only important that the algorithm respects the input and output format defined by the interface that it implements. The existing algorithms in the toolbox serve as an example.
