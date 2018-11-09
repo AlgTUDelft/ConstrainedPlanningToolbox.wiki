@@ -1,3 +1,3 @@
-Home
+[Home](Home)
 
-Algorithms
+[Algorithms](Algorithms)
