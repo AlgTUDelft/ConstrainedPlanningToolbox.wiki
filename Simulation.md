@@ -4,6 +4,8 @@ The toolbox provides two simulators which can be used to simulate agent policies
 
 **Class:** evaluation.CMDPSimulatorFiniteHorizon
 
+**Input:** CMDPInstance and an array with MDPSolutionFinite objects
+
 **Available statistics:**
 * Mean total reward of the agents, `getMeanReward()`
 * Mean total consumption of resource k, measured over all time steps, `getMeanTotalCost(k)`
@@ -15,6 +17,8 @@ The toolbox provides two simulators which can be used to simulate agent policies
 # POMDP simulator
 
 **Class:** evaluation.CPOMDPSimulatorFiniteHorizon
+
+**Input:** CPOMDPInstance and an array with POMDPSolutionFinite objects
 
 **Available statistics:**
 * Mean total reward of the agents, `getMeanReward()`
