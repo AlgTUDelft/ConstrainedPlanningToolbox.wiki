@@ -2,11 +2,17 @@ Solution objects represent the solution computed by a planning [algorithm](Algor
 
 
 # Solutions for Markov Decision Processes
-The solution corresponding to an agent is defined by an MDPSolutionFinite object, which provides a `getPolicy()` method that returns a policy that the agent should execute. 
+The solution corresponding to an agent is defined by an MDPSolutionFinite object, which provides a `getPolicy()` method that returns a policy that the agent should execute. We can distinguish two types of solutions, for which we provide an overview below.
 
-## Solutions
-* individual policy
-* set of policies
+### Individual policy
+**Class:** directly implemented by policies (see next section)
+
+If the agent has one single policy to execute, then the MDPSolutionFinite object can be seen as a wrapper around the policy, and the call to `getPolicy()` immediately returns the policy.
+
+### Set of policies
+**Class:** solutions.MDPPolicyFiniteSet
+
+The MDPPolicyFiniteSet class represents a solution in which an agent has a set of policies with corresponding probabilities. Upon calling the `getPolicy()' method, the solution object samples a policy from the distribution, which it subsequently returns. Each policy in the set should be represented by an MDPPolicyFinite, which we discuss below.
 
 
 ## Policies
