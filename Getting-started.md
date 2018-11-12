@@ -31,6 +31,6 @@ More detailed information about the specific steps can be found on the following
 * [Domains and problem instances](Domains)
 * [Algorithms](Algorithms)
 * [Solutions](Solutions)
-* [Simulation](Simulation)
+* [Evaluation](Evaluation)
 
 In order to get started with the toolbox, we recommend to read these pages carefully. After that, it is time to start testing based on the [examples](Examples%20in%20Java) provided.
