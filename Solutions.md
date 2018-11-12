@@ -20,6 +20,8 @@ The MDPPolicyFiniteSet class represents a solution in which an agent has a set o
 ## Policies
 Policies are represented by an MDPPolicyFinite object. This is an interface that contains the method getAction(t,s), which should return the action to be executed in state s at time t. Currently there are two implementations of the policy interface available, which we discuss below. The structure of the interface and the implementing classes is also visualized in the second figure.
 
+Both implementing classes also implement the MDPSolutionFinite interface, and they contain a function getPolicy() which returns its own object.
+
 ![MDP policy](https://github.com/erwinwalraven/ConstrainedPlanningToolbox/blob/master/images/policy_mdp.png)
 
 ![MDP policy implementations](https://github.com/erwinwalraven/ConstrainedPlanningToolbox/blob/master/images/policy_mdp_implementations.png)
@@ -27,22 +29,47 @@ Policies are represented by an MDPPolicyFinite object. This is an interface that
 ### Deterministic policy
 **Class:** solutions.MDPPolicyFiniteDet
 
-The MDPPolicyFiniteDet class also implements the MDPSolutionFinite interface, and contains a function getPolicy() which returns itself.
-
 The getAction(t,s) method returns the action to be executed in state s at time t.
 
 
 ### Stochastic policy
 **Class:** solutions.MDPPolicyFiniteStochastic
 
-The MDPPolicyFiniteStochastic class also implements the MDPSolutionFinite interface, and contains a function getPolicy() which returns itself.
-
 The getAction(t,s) method samples an action from the distribution represented by the stochastic policy, and it returns this action. Calling getAction(t,s) multiple times for the same t and s may give different actions due to the stochastic nature of the policy.
 
 
 # Solutions for Partially Observable Markov Decision Processes
+The solution corresponding to an agent is defined by an POMDPSolutionFinite object, which provides a `getPolicy()` method that returns a policy that the agent should execute. We can distinguish two types of solutions, for which we provide an overview below.
 
-* vector-based policy
-* deterministic policy graph
-* stochastic finite-state controller
-* set of policies
+
+### Individual policy
+**Class:** directly implemented by policies (see next section)
+
+If the agent has one single policy to execute, then the POMDPSolutionFinite object can be seen as a wrapper around the policy, and the call to `getPolicy()` immediately returns the policy.
+
+### Set of policies
+**Class:** solutions.POMDPPolicyFiniteSet
+
+The POMDPPolicyFiniteSet class represents a solution in which an agent has a set of policies with corresponding probabilities. Upon calling the `getPolicy()' method, the solution object samples a policy from the distribution, which it subsequently returns. Each policy in the set should be represented by an POMDPPolicyFinite, which we discuss below.
+
+## Policies
+Policies are represented by an POMDPPolicyFinite object. This is an interface that contains the method getAction(b,t), which should return the action to be executed in belief b at time t. Currently there are three implementations of the policy interface available, which we discuss below. The structure of the interface and the implementing classes is also visualized in the second figure.
+
+All implementing classes also implement the POMDPSolutionFinite interface, and they contain a function getPolicy() which returns its own object.
+
+### Deterministic vector-based policy
+**Class:** solutions.POMDPPolicyFiniteVector
+
+The getAction(b,t) method returns the action to be executed in belief b at time t. The policy is represented by a set of alpha vectors for each time step.
+
+
+### Deterministic finite-state controller
+**Class:** solutions.POMCPPolicyFiniteGraph
+
+The getAction(b,t) method returns the action to be executed in belief b at time t.
+
+
+### Stochastic finite-state controller
+**Class:** solutions.POMDPPolicyFiniteVector
+
+The getAction(b,t) method returns the action to be executed in belief b at time t.
