@@ -1,5 +1,7 @@
 The toolbox provides two simulators which can be used to simulate agent policies in an environment. A simulator takes an [instance](Domains) and a [solution](Solutions) as input arguments, and the `run()` method can be invoked to run the desired number of simulation runs. During these runs the simulator keeps track of statistics such as the mean reward and the consumption of resources. More details about the simulators can be found below.
 
+![Instance generator](https://github.com/erwinwalraven/ConstrainedPlanningToolbox/blob/master/images/simulator.png)
+
 # MDP simulator
 
 **Class:** evaluation.CMDPSimulatorFiniteHorizon
