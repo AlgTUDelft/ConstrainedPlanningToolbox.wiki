@@ -27,11 +27,15 @@ Policies are represented by an MDPPolicyFinite object. This is an interface that
 ### Deterministic policy
 **Class:** solutions.MDPPolicyFiniteDet
 
+**Relation to solution object:** The MDPPolicyFiniteDet class also implements the MDPSolutionFinite interface, and contains a function getPolicy() which returns itself.
+
 The getAction(t,s) method returns the action to be executed in state s at time t.
 
 
 ### Stochastic policy
 **Class:** solutions.MDPPolicyFiniteStochastic
+
+**Relation to solution object:** The MDPPolicyFiniteStochastic class also implements the MDPSolutionFinite interface, and contains a function getPolicy() which returns itself.
 
 The getAction(t,s) method samples an action from the distribution represented by the stochastic policy, and it returns this action. Calling getAction(t,s) multiple times for the same t and s may give different actions due to the stochastic nature of the policy.
 
