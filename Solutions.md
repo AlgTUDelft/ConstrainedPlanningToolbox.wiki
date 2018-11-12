@@ -4,6 +4,8 @@ Solution objects represent the solution computed by a planning [algorithm](Algor
 # Solutions for Markov Decision Processes
 The solution corresponding to an agent is defined by an MDPSolutionFinite object, which provides a `getPolicy()` method that returns a policy that the agent should execute. We can distinguish two types of solutions, for which we provide an overview below.
 
+![MDP solution](https://github.com/erwinwalraven/ConstrainedPlanningToolbox/blob/master/images/solution_mdp.png)
+
 ### Individual policy
 **Class:** directly implemented by policies (see next section)
 
