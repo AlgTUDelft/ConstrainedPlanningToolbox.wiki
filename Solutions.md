@@ -23,7 +23,7 @@ If the agent has one single policy to execute, then the MDPSolutionFinite object
 ### Set of policies
 **Class:** solutions.MDPPolicyFiniteSet
 
-The MDPPolicyFiniteSet class represents a solution in which an agent has a set of policies with corresponding probabilities. Upon calling the `getPolicy()' method, the solution object samples a policy from the distribution, which it subsequently returns. Each policy in the set should be represented by an MDPPolicyFinite, which we discuss below.
+The MDPPolicyFiniteSet class represents a solution in which an agent has a set of policies with corresponding probabilities. Upon calling the `getPolicy()' method, the solution object samples a policy from the distribution, which it subsequently returns. Each policy in the set should be represented by an MDPPolicyFinite object, which we discuss below.
 
 
 ## MDP policies
@@ -59,7 +59,7 @@ If the agent has one single policy to execute, then the POMDPSolutionFinite obje
 ### Set of policies
 **Class:** solutions.POMDPPolicyFiniteSet
 
-The POMDPPolicyFiniteSet class represents a solution in which an agent has a set of policies with corresponding probabilities. Upon calling the `getPolicy()' method, the solution object samples a policy from the distribution, which it subsequently returns. Each policy in the set should be represented by an POMDPPolicyFinite, which we discuss below.
+The POMDPPolicyFiniteSet class represents a solution in which an agent has a set of policies with corresponding probabilities. Upon calling the `getPolicy()' method, the solution object samples a policy from the distribution, which it subsequently returns. Each policy in the set should be represented by an POMDPPolicyFinite object, which we discuss below.
 
 ## POMDP policies
 Policies are represented by an POMDPPolicyFinite object. This is an interface that contains multiple methods:
