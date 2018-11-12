@@ -63,6 +63,8 @@ Currently there are three implementations of the policy interface available, whi
 
 _All implementing classes also implement the POMDPSolutionFinite interface, and they contain a function getPolicy() which returns its own object._
 
+![POMDP policy implementations](https://github.com/erwinwalraven/ConstrainedPlanningToolbox/blob/master/images/policy_pomdp_implementations.png)
+
 ### Deterministic vector-based policy
 **Class:** solutions.POMDPPolicyFiniteVector
 
@@ -72,7 +74,7 @@ The getAction(b,t) method returns the action to be executed in belief b at time 
 ### Deterministic finite-state controller
 **Class:** solutions.POMDPPolicyFiniteGraph
 
-The getAction(b,t) method returns the action to be executed in belief b at time t. The update(a,o) method implements the transition of controller states, and reset() sets the current state to the initial state of the controller.
+The getAction(b,t) method returns the action to be executed based on the current state of the finite-state controller. The update(a,o) method implements the transition of controller states, and reset() sets the current state to the initial state of the controller.
 
 For more details about this policy representation we refer to: Walraven, E., & Spaan, M. T. J. (2018). Column Generation Algorithms for Constrained POMDPs. Journal of Artificial Intelligence Research, 62, 489–533.
 
@@ -80,6 +82,6 @@ For more details about this policy representation we refer to: Walraven, E., & S
 ### Stochastic finite-state controller
 **Class:** solutions.POMDPPolicyFiniteFSC
 
-The getAction(b,t) method returns the action to be executed in belief b at time t. The update(a,o) method implements the transition of controller states, and reset() sets the current state to the initial state of the controller.
+The getAction(b,t) method returns the action to be executed based on the current state of the finite-state controller. The update(a,o) method implements the transition of controller states, and reset() sets the current state to the initial state of the controller.
 
 For more details about this policy representation we refer to: Poupart, P., Malhotra, A., Pei, P., Kim, K.E., Goh, B., & Bowling, M. (2015). Approximate Linear Programming for Constrained Partially Observable Markov Decision Processes. In Proceedings of the 29th AAAI Conference on Artificial Intelligence (pp. 3342–3348).
