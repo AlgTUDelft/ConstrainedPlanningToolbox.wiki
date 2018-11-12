@@ -1,5 +1,14 @@
 Solution objects represent the solution computed by a planning [algorithm](Algorithms), and they can be used by the agents to decide how to behave in an uncertain environment with limited resource availability. For example, a solution can be a policy describing the action to execute depending on the environment state. Other examples are collections of policies and finite-state controllers. The toolbox provide generic data structures which represent such solutions, and below we discuss them in more detail for both Markov Decision Processes and Partially Observable Markov Decision Processes.
 
+# Overview of solution representations
+* [Set of MDP policies](Solutions#set-of-policies)
+* [Deterministic MDP policy](Solutions#deterministic-policy)
+* [Stochastic MDP policy](Solutions#stochastic-policy)
+* [Set of POMDP policies](Solutions#set-of-policies-1)
+* [Deterministic vector-based POMDP policy](Solutions#deterministic-vector-based-policy)
+* [Deterministic finite-state controller for POMDPs](Solutions#deterministic-finite-state-controller)
+* [Stochastic finite-state controller for POMDPs](Solutions#stochastic-finite-state-controller)
+
 
 # Solutions for Markov Decision Processes
 The solution corresponding to an agent is defined by an MDPSolutionFinite object, which provides a `getPolicy()` method that returns a policy that the agent should execute. We can distinguish two types of solutions, for which we provide an overview below.
