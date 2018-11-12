@@ -17,10 +17,10 @@ If the agent has one single policy to execute, then the MDPSolutionFinite object
 The MDPPolicyFiniteSet class represents a solution in which an agent has a set of policies with corresponding probabilities. Upon calling the `getPolicy()' method, the solution object samples a policy from the distribution, which it subsequently returns. Each policy in the set should be represented by an MDPPolicyFinite, which we discuss below.
 
 
-## Policies
+## MDP policies
 Policies are represented by an MDPPolicyFinite object. This is an interface that contains the method getAction(t,s), which should return the action to be executed in state s at time t. Currently there are two implementations of the policy interface available, which we discuss below. The structure of the interface and the implementing classes is also visualized in the second figure.
 
-Both implementing classes also implement the MDPSolutionFinite interface, and they contain a function getPolicy() which returns its own object.
+_Both implementing classes also implement the MDPSolutionFinite interface, and they contain a function getPolicy() which returns its own object._
 
 ![MDP policy](https://github.com/erwinwalraven/ConstrainedPlanningToolbox/blob/master/images/policy_mdp.png)
 
@@ -52,10 +52,16 @@ If the agent has one single policy to execute, then the POMDPSolutionFinite obje
 
 The POMDPPolicyFiniteSet class represents a solution in which an agent has a set of policies with corresponding probabilities. Upon calling the `getPolicy()' method, the solution object samples a policy from the distribution, which it subsequently returns. Each policy in the set should be represented by an POMDPPolicyFinite, which we discuss below.
 
-## Policies
-Policies are represented by an POMDPPolicyFinite object. This is an interface that contains the method getAction(b,t), which should return the action to be executed in belief b at time t. Currently there are three implementations of the policy interface available, which we discuss below. The structure of the interface and the implementing classes is also visualized in the second figure.
+## POMDP policies
+Policies are represented by an POMDPPolicyFinite object. This is an interface that contains multiple methods:
 
-All implementing classes also implement the POMDPSolutionFinite interface, and they contain a function getPolicy() which returns its own object.
+* getAction(b,t): returns the action to be executed in belief b at time t
+* update(a,o): update data structure representing the policy, depending on the action executed by the agent and the observation received (e.g., transition to a new state in a finite-state controller)
+* reset(): resets the data structures which represents the policy (e.g., set state of finite-state controller to initial state)
+
+Currently there are three implementations of the policy interface available, which we discuss below. The structure of the interface and the implementing classes is also visualized in the figure.
+
+_All implementing classes also implement the POMDPSolutionFinite interface, and they contain a function getPolicy() which returns its own object._
 
 ### Deterministic vector-based policy
 **Class:** solutions.POMDPPolicyFiniteVector
@@ -64,12 +70,16 @@ The getAction(b,t) method returns the action to be executed in belief b at time 
 
 
 ### Deterministic finite-state controller
-**Class:** solutions.POMCPPolicyFiniteGraph
+**Class:** solutions.POMDPPolicyFiniteGraph
 
-The getAction(b,t) method returns the action to be executed in belief b at time t.
+The getAction(b,t) method returns the action to be executed in belief b at time t. The update(a,o) method implements the transition of controller states, and reset() sets the current state to the initial state of the controller.
+
+For more details about this policy representation we refer to: Walraven, E., & Spaan, M. T. J. (2018). Column Generation Algorithms for Constrained POMDPs. Journal of Artificial Intelligence Research, 62, 489–533.
 
 
 ### Stochastic finite-state controller
-**Class:** solutions.POMDPPolicyFiniteVector
+**Class:** solutions.POMDPPolicyFiniteFSC
 
-The getAction(b,t) method returns the action to be executed in belief b at time t.
+The getAction(b,t) method returns the action to be executed in belief b at time t. The update(a,o) method implements the transition of controller states, and reset() sets the current state to the initial state of the controller.
+
+For more details about this policy representation we refer to: Poupart, P., Malhotra, A., Pei, P., Kim, K.E., Goh, B., & Bowling, M. (2015). Approximate Linear Programming for Constrained Partially Observable Markov Decision Processes. In Proceedings of the 29th AAAI Conference on Artificial Intelligence (pp. 3342–3348).
