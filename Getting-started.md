@@ -2,6 +2,8 @@ The ConstrainedPlanningToolbox is a toolbox for planning under uncertainty in pr
 
 The toolbox has been designed based on a simple workflow that consists of three steps: formalize a planning problem with constraints, solve the problem and evaluate the solution. These steps also align with the packages in the source code. A visual representation of the workflow and additional details are provided below. For each step we indicate the relevant input and output. 
 
+![Workflow](https://github.com/erwinwalraven/ConstrainedPlanningToolbox/blob/master/images/workflow.png)
+
 
 # 1. Create a problem instance
 In the first step a planning problem with constraints is defined based on an application [domain](Domains). Such a planning problem is formalized as a [problem instance](Domains).
