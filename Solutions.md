@@ -18,9 +18,11 @@ The MDPPolicyFiniteSet class represents a solution in which an agent has a set o
 
 
 ## Policies
-Policies are represented by an MDPPolicyFinite object. This is an interface that contains the method getAction(t,s), which should return the action to be executed in state s at time t. Currently there are two implementations of the policy interface available, which we discuss below.
+Policies are represented by an MDPPolicyFinite object. This is an interface that contains the method getAction(t,s), which should return the action to be executed in state s at time t. Currently there are two implementations of the policy interface available, which we discuss below. The structure of the interface and the implementing classes is also visualized in the second figure.
 
 ![MDP policy](https://github.com/erwinwalraven/ConstrainedPlanningToolbox/blob/master/images/policy_mdp.png)
+
+![MDP policy implementations](https://github.com/erwinwalraven/ConstrainedPlanningToolbox/blob/master/images/policy_mdp_implementations.png)
 
 ### Deterministic policy
 **Class:** solutions.MDPPolicyFiniteDet
