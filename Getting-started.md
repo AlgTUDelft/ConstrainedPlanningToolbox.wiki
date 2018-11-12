@@ -19,7 +19,7 @@ In the second step a [planning algorithm](Algorithms) can be used to obtain a [s
 **Output:** solution
 
 # 3. Evaluate the solution
-The solution computed by a planning algorithm can be evaluated using a [simulator](Simulation), which keeps track of several statistics regarding the performance of the solution in the given domain.
+The solution computed by a planning algorithm can be evaluated using a [simulator](Evaluation), which keeps track of several statistics regarding the performance of the solution in the given domain.
 
 **Input:** solution
 
