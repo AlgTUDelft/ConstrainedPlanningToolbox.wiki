@@ -5,12 +5,11 @@ The toolbox provides two simulators which can be used to simulate agent policies
 **Class:** evaluation.CMDPSimulatorFiniteHorizon
 
 **Available statistics:**
-* Mean total reward of the agents, getMeanReward()
-* Mean total consumption of a resource k, measured over all time steps, getMeanTotalCost(k)
-* Mean instantaneous consumption of resource k at time t, getMeanInstantaneousCost(k,t)
-* Empirical estimate of probability that limit of resource k is exceeded, getViolationProbabilityEstimateTotal(k). This statistic is only provided for problems with budget constraints.
-* Empirical estimate of probability that limit of resource k is exceeded at time t, getViolationProbabilityEstimateInstantaneous(k,t). This statistic is only provided for problems with instantaneous constraints.
-
+* Mean total reward of the agents, `getMeanReward()`
+* Mean total consumption of resource k, measured over all time steps, `getMeanTotalCost(k)`
+* Mean instantaneous consumption of resource k at time t, `getMeanInstantaneousCost(k,t)`
+* Empirical estimate of probability that limit of resource k is exceeded, `getViolationProbabilityEstimateTotal(k)`. This statistic is only provided for problems with budget constraints.
+* Empirical estimate of probability that limit of resource k is exceeded at time t, `getViolationProbabilityEstimateInstantaneous(k,t)`. This statistic is only provided for problems with instantaneous constraints.
 
 
 # POMDP simulator
@@ -18,7 +17,9 @@ The toolbox provides two simulators which can be used to simulate agent policies
 **Class:** evaluation.CPOMDPSimulatorFiniteHorizon
 
 **Available statistics:**
-* test
-* test
+* Mean total reward of the agents, `getMeanReward()`
+* Mean total cost of the agents, `getMeanCost()`
+* Standard deviation of the total reward of the agents, `getStdReward()`
+* Standard deviation of the total cost of the agents, `getStdCost()`
 
 
