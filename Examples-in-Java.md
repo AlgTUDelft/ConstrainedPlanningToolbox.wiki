@@ -49,6 +49,7 @@ sim.run(1000000);
 System.out.println("Mean reward: "+sim.getMeanReward());
 ```
 
+The example code in executables.TestCMDP shows how other problem domains and algorithms can be used.
 
 
 
