@@ -1,8 +1,8 @@
 # Starting the server
 explain and link to [protocol](Client-server-architecture)
 
-# Markov Decision Processes
+# Solving MDP with constraints
 
+# Solving POMDP with constraints
 
-# Partially Observable Markov Decision Processes
-
+# Defining new domains and problem instances
