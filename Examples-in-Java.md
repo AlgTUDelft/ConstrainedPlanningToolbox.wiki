@@ -1,6 +1,6 @@
 The toolbox comes with example code which illustrates how problem instances can be solved for both MDPs and POMDPs. This page provides a more elaborate description of these examples. In addition to the examples based on built-in problem domains, we also explain how new problem domains can be defined.
 
-# Solving MDP with constraints
+# Solving MDPs with constraints
 
 The class executables.TestCMDP provides example code for solving an MDP problem instance with constraints. In the first few lines the LP solver and random generator are initialized. The LP solver LPSolve can be used by initializing LPSolverLPSolve rather than LPSolverGurobi.
 
@@ -53,7 +53,7 @@ The example code in executables.TestCMDP shows how other problem domains and alg
 
 
 
-# Solving POMDP with constraints
+# Solving POMDPs with constraints
 
 The example code for POMDPs with constraints can be found in executables.TestCPOMDP. It follows exactly the same structure as the example for MDPs, and additional explanations are therefore omitted.
 
@@ -89,6 +89,6 @@ System.out.println("Mean reward: "+sim.getMeanValue());
 System.out.println("Mean cost: "+sim.getMeanCost());
 ```
 
-
-
 # Defining new domains and problem instances
+
+TODO: introduce data structure
