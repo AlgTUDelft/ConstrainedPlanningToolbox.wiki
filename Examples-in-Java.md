@@ -74,15 +74,12 @@ try {
 }	
 POMDPSolutionFinite[] solution = solver.solve();
 				
-		
-// print expected reward
 double expectedReward = 0.0;
 for(int i=0; i<solution.length; i++) {
     expectedReward += solution[i].getExpectedReward();
 }
 System.out.println("Expected reward: "+expectedReward);
 		
-// run simulations to evaluate solution
 CPOMDPSimulatorFiniteHorizon sim = new CPOMDPSimulatorFiniteHorizon(instance, solution, rnd);
 sim.run(1000000);
 System.out.println("Mean reward: "+sim.getMeanValue());
