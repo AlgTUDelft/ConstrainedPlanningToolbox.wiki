@@ -55,4 +55,40 @@ The example code in executables.TestCMDP shows how other problem domains and alg
 
 # Solving POMDP with constraints
 
+The example code for POMDPs with constraints can be found in executables.TestCPOMDP. It follows exactly the same structure as the example for MDPs, and additional explanations are therefore omitted.
+
+```java
+LPSolver lpSolver = new LPSolverGurobi();
+Random rnd = new Random(222);
+
+CPOMDPInstanceGenerator generator = new CBMGenerator();	
+int nAgents = 2;
+int nDecisions = 10;
+CPOMDPInstance instance = generator.getInstance(nAgents, nDecisions);
+
+CPOMDPAlgorithm solver = new CGCP(lpSolver, rnd);
+try {
+    solver.setInstance(instance);
+} catch (UnsupportedInstanceException e) {
+    e.printStackTrace();
+}	
+POMDPSolutionFinite[] solution = solver.solve();
+				
+		
+// print expected reward
+double expectedReward = 0.0;
+for(int i=0; i<solution.length; i++) {
+    expectedReward += solution[i].getExpectedReward();
+}
+System.out.println("Expected reward: "+expectedReward);
+		
+// run simulations to evaluate solution
+CPOMDPSimulatorFiniteHorizon sim = new CPOMDPSimulatorFiniteHorizon(instance, solution, rnd);
+sim.run(1000000);
+System.out.println("Mean reward: "+sim.getMeanValue());
+System.out.println("Mean cost: "+sim.getMeanCost());
+```
+
+
+
 # Defining new domains and problem instances
