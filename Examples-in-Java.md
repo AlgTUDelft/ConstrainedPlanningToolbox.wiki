@@ -66,13 +66,13 @@ int nAgents = 2;
 int nDecisions = 10;
 CPOMDPInstance instance = generator.getInstance(nAgents, nDecisions);
 
-CPOMDPAlgorithm solver = new CGCP(lpSolver, rnd);
+CPOMDPAlgorithm alg = new CGCP(lpSolver, rnd);
 try {
-    solver.setInstance(instance);
+    alg.setInstance(instance);
 } catch (UnsupportedInstanceException e) {
     e.printStackTrace();
 }	
-POMDPSolutionFinite[] solution = solver.solve();
+POMDPSolutionFinite[] solution = alg.solve();
 				
 double expectedReward = 0.0;
 for(int i=0; i<solution.length; i++) {
