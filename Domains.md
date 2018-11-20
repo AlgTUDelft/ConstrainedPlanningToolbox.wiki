@@ -98,6 +98,6 @@ Condition-based maintenance is a practice to reduce maintenance cost of systems 
 
 
 # Define your own domain
-New domains can be added by creating a new package in the algorithms package. The new package should contain an implementation of the CMDPInstanceGenerator interface or the CPOMDPInstanceGenerator interface. The existing domains in the toolbox serve as an example. It is also possible to define problem instances directly without creating a generator first. This is illustrated in the [examples](Examples%20in%20Java).
+New domains can be added by creating a new package in the domains package. The new package should contain an implementation of the CMDPInstanceGenerator interface or the CPOMDPInstanceGenerator interface. The existing domains in the toolbox serve as an example. It is also possible to define problem instances directly without creating a generator first. This is illustrated in the [examples](Examples%20in%20Java).
 
 
