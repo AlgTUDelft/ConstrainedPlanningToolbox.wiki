@@ -48,5 +48,29 @@ The POMDP class represents a basic finite-horizon Partially Observable Markov De
 4. Set feasible actions using the method setFeasibleActions (optional)
 
 # CMDP
+The CMDP class represents a basic finite-horizon Markov Decision Process with additional cost functions, and it extends the MDP class.
+
+### Attributes
+* costFunctions: a list containing cost functions. Each cost function is defined by an array costFunction such that costFunction[s][a] is the cost for executing action a in state s
+* minCost: array with minimum cost for each cost function, computed upon initialization
+* maxCost: array with maximum cost for each cost function, computed upon initialization
+
+### Initialization
+1. Create CMDP object using the constructor `CMDP(int nStates, int nActions, List<double[][]> costFunctions, int initialState, int nDecisions)`
+2. Set a reward function using the method setRewardFunction
+3. Set a transition function using the method setTransitionFunction
+4. Set feasible actions using the method setFeasibleActions (optional)
 
 # CPOMDP
+The CPOMDP class represents a basic finite-horizon Partially Observable Markov Decision Process with additional cost functions, and it extends the POMDP class.
+
+### Attributes
+* costFunctions: a list containing cost functions. Each cost function is defined by an array costFunction such that costFunction[s][a] is the cost for executing action a in state s
+* minCost: array with minimum cost for each cost function, computed upon initialization
+* maxCost: array with maximum cost for each cost function, computed upon initialization
+
+### Initialization
+1. Create CPOMDP object using the constructor `CPOMDP(int nStates, int nActions, int nObservations, List<double[][]> costFunctions, double[][][] observationFunction, BeliefPoint b0, int nDecisions)`
+2. Set a reward function using the method setRewardFunction
+3. Set a transition function using the method setTransitionFunction
+4. Set feasible actions using the method setFeasibleActions (optional)
