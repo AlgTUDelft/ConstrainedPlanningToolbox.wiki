@@ -5,7 +5,7 @@ For users of Python we provide additional source code which makes it possible to
 The Python client and Java server communicate using a client-server architecture. A full description of this architecture is provided [here](Client-server-architecture). Starting the server is straightforward: it only requires running the class executables.Server or the Server.jar file that is included in the archive. After starting the server, it waits until a client connects, after which it can process requests.
 
 # Solving MDP with constraints
-We illustrate how an MDP planning problem with constraints can be solved in Python. We follow the same example as the corresponding [Java example](Examples%20in%20Java#solving-mdps-with-constraints). First it is required to connect to the Java server:
+We illustrate how an MDP planning problem with constraints can be solved in Python. We follow the same example as the corresponding [Java example](Examples%20in%20Java#solving-mdps-with-constraints). The Python code can be found in TestCMDP.py. First it is required to connect to the Java server:
 
 ```
 ToolboxServer.connect()
@@ -41,5 +41,27 @@ ToolboxServer.disconnect()
 
 
 # Solving POMDP with constraints
+
+The example code for POMDPs with constraints can be found in TestCPOMDP.py. It follows exactly the same structure as the example for MDPs, and additional explanations are therefore omitted.
+
+```
+ToolboxServer.connect()
+
+num_agents = 1
+num_decisions = 7
+instance = InstanceGenerator.get_cbm_instance(num_agents, num_decisions)
+
+expected_reward = CGCP.solve(instance)
+print("Expected reward:", expected_reward)
+print("Cost limit: ", instance.get_cost_limit(0))
+
+sim = CPOMDPSimulator(instance)
+mean_reward = sim.run(1000)
+print("Mean reward:", mean_reward)
+print("Mean cost:", sim.get_mean_cost())
+
+ToolboxServer.disconnect()
+```
+
 
 # Defining new domains and problem instances
