@@ -88,6 +88,56 @@ System.out.println("Mean cost: "+sim.getMeanCost());
 ```
 
 # Defining new domains and problem instances
-New domains and problem instances can be defined by initializing CMDP and CPOMDP objects, as described in the [description](MDP-and-POMDP-data-structures) of these classes. The code example below provides two toy examples for problem instances with a budget constraint.
+New domains and problem instances can be defined by initializing CMDP and CPOMDP objects, as described in the [description](MDP-and-POMDP-data-structures) of these classes. The code example below provides two toy examples for problem instances with a budget constraint. The corresponding source code can be found in executables.ToyExamples. We start with defining the basic properties of an MDP model:
 
-**TODO**
+```java
+int nStates = 2;
+int nActions = 2;
+int nDecisions = 10;
+int initialState = 0;
+```
+
+We define a reward function that only gives reward in case action 1 is executed in state 1:
+
+```java
+double[][] rewardFunction = new double[nStates][nActions];
+rewardFunction[1][1] = 10.0;
+```
+Next, we define a reward function in which action 0 always transitions to state 0. When executing action 1 in state 0, it transitions to state 1 with probability 0.9, and it remains in state 0 with probability 0.1. When executing action 1 in state 1 then the state remains unchanged.
+
+```java
+int[][][] transitionDestinations = new int[nStates][nActions][];
+double[][][] transitionProbabilities = new double[nStates][nActions][];
+
+transitionDestinations[0][0] = new int[]{0};
+transitionProbabilities[0][0] = new double[]{1.0};
+
+transitionDestinations[0][1] = new int[]{0, 1};
+transitionProbabilities[0][1] = new double[]{0.1, 0.9};
+
+transitionDestinations[1][0] = new int[]{0};
+transitionProbabilities[1][0] = new double[]{1.0};
+
+transitionDestinations[1][1] = new int[]{1};
+transitionProbabilities[1][1] = new double[]{1.0};
+```
+
+After defining the reward and transitions it is time to define a cost function. We define a function such that the cost is 2 in case action 1 is executed in state 1, and the cost is 0 otherwise.
+
+```java
+double[][] costFunction = new double[nStates][nActions];
+costFunction[1][1] = 2.0;
+List<double[][]> costFunctions = new ArrayList<double[][]>();
+costFunctions.add(costFunction);
+```
+
+Finally, we can construct a CMDP object and we define a problem instance with budget constraints, in which the total budget is 0.5. Note that we have just one agent in this example. Creating instances with multiple agents works similarly, except that it is required to create multiple CMDP objects. Adding more constraints corresponds to creating additional cost functions with associated budgets. Problem instances with instantaneous constraints can be defined using the method CMDPInstance.createInstantaneousInstance.
+
+```java
+CMDP cmdp = new CMDP(nStates, nActions, costFunctions, initialState, nDecisions);
+cmdp.setRewardFunction(rewardFunction);
+cmdp.setTransitionFunction(transitionDestinations, transitionProbabilities);
+
+CMDPInstance cmdpInstance = CMDPInstance.createBudgetInstance(new CMDP[]{cmdp}, new double[]{0.5}, nDecisions);
+```
+
