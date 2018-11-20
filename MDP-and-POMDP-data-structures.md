@@ -18,7 +18,12 @@ The MDP class represents a basic finite-horizon Markov Decision Process.
 * timeRewardFunction: timeRewardFunction[t][s][a] is the reward collected when executing action a in state s at time t. This function is only defined if hasTimeDependentReward equals true.
 * minReward: minimum reward in the model, computed upon setting reward function
 * maxReward: maximum reward in the model, computed upon setting reward function
-
+* transitionsDefined: true if transitions have been set, false otherwise
+* hasTimeDependentTransitions: true if transitions are time dependent, false otherwise
+* transitionDestinations: transitionDestinations[s][a] is an array containing states reachable when executing action a in state s. This function is only defined if hasTimeDependentTransitions equals false.
+* transitionProbabilities: transitionProbabilities[s][a] is an array containing the transition probabilities for the states reachable when executing action a in state s. These probabilities correspond to the destinations in transitionDestinations[s][a]. This function is only defined if hasTimeDependentTransitions equals false.
+* timeTransitionDestinations: timeTransitionDestinations[t][s][a] is an array containing states reachable when executing action in state s at time t. This function is only defined if hasTimeDependentTransitions equals true.
+* timeTransitionProbabilities: timeTransitionProbabilities[t][s][a] is an array containing transition probabilities for the states reachable when executing action a in states s. These probabilities correspond to the destinations in timeTransitionDestinations[t][s][a]. This function is only defined if hasTimeDependentTransitions equals true.
 
 
 ### Initialization
