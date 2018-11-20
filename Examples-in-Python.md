@@ -63,6 +63,10 @@ ToolboxServer.disconnect()
 
 
 # Defining new domains and problem instances
-New domains and problem instances can be defined by initializing CMDP and CPOMDP objects. These objects follow roughly the same structure as the [objects in Java](MDP-and-POMDP-data-structures), except that there is no inheritance structure.
+New domains and problem instances can be defined by initializing CMDP and CPOMDP objects. These objects follow roughly the same structure as the [objects in Java](MDP-and-POMDP-data-structures), except that there is no inheritance structure. The Python code corresponding to the [Java example](Examples%20in%20Java) is as follows:
+
+```
+test
+```
 
 
