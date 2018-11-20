@@ -1,1 +1,0 @@
-here we describe how to contact us in case of bugs, questions, etc
