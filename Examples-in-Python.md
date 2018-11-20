@@ -47,8 +47,8 @@ The example code for POMDPs with constraints can be found in TestCPOMDP.py. It f
 ```
 ToolboxServer.connect()
 
-num_agents = 1
-num_decisions = 7
+num_agents = 2
+num_decisions = 10
 instance = InstanceGenerator.get_cbm_instance(num_agents, num_decisions)
 
 expected_reward = CGCP.solve(instance)
