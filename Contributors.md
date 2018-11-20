@@ -22,4 +22,4 @@ Feel free to contact us in case you have questions or other remarks related to t
 
 
 # Acknowledgments
-Erwin Walraven and Frits de Nijs were funded by distribution system operator Alliander and the Netherlands Organisation for Scientific Research (NWO).
+Erwin Walraven and Frits de Nijs were funded by distribution system operator [Alliander](https://www.alliander.com/) and the Netherlands Organisation for Scientific Research ([NWO](https://www.nwo.nl/)).
