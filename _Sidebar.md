@@ -14,8 +14,8 @@
 
 [Examples in Python](Examples%20in%20Python)
 
-[How to contribute](Contributors#how-to-contribute)
+[How to contribute](Contributors-and-contact-details#how-to-contribute)
 
-[Contributors](Contributors)
+[Contributors](Contributors-and-contact-details)
 
-[Contact](Contributors#contact-details)
+[Contact](Contributors-and-contact-details#contact-details)
