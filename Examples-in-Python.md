@@ -53,12 +53,10 @@ instance = InstanceGenerator.get_cbm_instance(num_agents, num_decisions)
 
 expected_reward = CGCP.solve(instance)
 print("Expected reward:", expected_reward)
-print("Cost limit: ", instance.get_cost_limit(0))
 
 sim = CPOMDPSimulator(instance)
 mean_reward = sim.run(1000)
 print("Mean reward:", mean_reward)
-print("Mean cost:", sim.get_mean_cost())
 
 ToolboxServer.disconnect()
 ```
