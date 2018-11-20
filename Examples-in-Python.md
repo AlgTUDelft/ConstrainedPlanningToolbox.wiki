@@ -63,3 +63,6 @@ ToolboxServer.disconnect()
 
 
 # Defining new domains and problem instances
+New domains and problem instances can be defined by initializing CMDP and CPOMDP objects. These objects follow roughly the same structure as the [objects in Java](MDP-and-POMDP-data-structures), except that there is no inheritance structure.
+
+
