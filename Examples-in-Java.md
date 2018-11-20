@@ -88,5 +88,6 @@ System.out.println("Mean cost: "+sim.getMeanCost());
 ```
 
 # Defining new domains and problem instances
+New domains and problem instances can be defined by initializing CMDP and CPOMDP objects, as described in the [description](MDP-and-POMDP-data-structures) of these classes. The code example below provides two toy examples for problem instances with a budget constraint.
 
-TODO: introduce data structure
+**TODO**
