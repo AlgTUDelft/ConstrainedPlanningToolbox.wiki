@@ -141,3 +141,24 @@ cmdp.setTransitionFunction(transitionDestinations, transitionProbabilities);
 CMDPInstance cmdpInstance = CMDPInstance.createBudgetInstance(new CMDP[]{cmdp}, new double[]{0.5}, nDecisions);
 ```
 
+For POMDPs the problem instances can be defined in a similar fashion. Below we illustrate how a POMDP with full observability is created, which means that the observations correspond to state, and the initial belief assigns probability 1 to state 0.
+
+```java
+int nObservations = 2;
+double[][][] observationFunction = new double[nActions][nStates][nObservations];
+
+for(int a=0; a<nActions; a++) {
+    for(int sNext=0; sNext<nStates; sNext++) {
+        int o = sNext;
+        observationFunction[a][sNext][o] = 1.0;
+    }
+}
+
+BeliefPoint b0 = new BeliefPoint(new double[]{1.0, 0.0});
+
+CPOMDP cpomdp = new CPOMDP(nStates, nActions, nObservations, costFunctions, observationFunction, b0, nDecisions);
+cpomdp.setRewardFunction(rewardFunction);
+cpomdp.setTransitionFunction(transitionDestinations, transitionProbabilities);
+
+CPOMDPInstance cpomdpInstance = CPOMDPInstance.createBudgetInstance(new CPOMDP[]{cpomdp}, new double[]{0.5}, nDecisions);
+```
