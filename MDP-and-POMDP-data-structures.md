@@ -34,6 +34,18 @@ The MDP class represents a basic finite-horizon Markov Decision Process.
 
 
 # POMDP
+The POMDP class represents a basic finite-horizon Partially Observable Markov Decision Process, and it extends the MDP class.
+
+### Attributes
+* nObservations: number of observations
+* observationFunction: observationFunction[a][sNext][o] represents the probability to observe o after executing a and transitioning to state sNext.
+* b0: the initial belief, represented by a BeliefPoint object
+
+### Initialization
+1. Create POMDP object using the constructor `POMDP(int nStates, int nActions, int nObservations, double[][][] observationFunction, BeliefPoint b0, int nDecisions)`
+2. Set a reward function using the method setRewardFunction
+3. Set a transition function using the method setTransitionFunction
+4. Set feasible actions using the method setFeasibleActions (optional)
 
 # CMDP
 
