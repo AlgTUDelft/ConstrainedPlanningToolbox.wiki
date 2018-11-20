@@ -5,6 +5,40 @@ For users of Python we provide additional source code which makes it possible to
 The Python client and Java server communicate using a client-server architecture. A full description of this architecture is provided [here](Client-server-architecture). Starting the server is straightforward: it only requires running the class executables.Server or the Server.jar file that is included in the archive. After starting the server, it waits until a client connects, after which it can process requests.
 
 # Solving MDP with constraints
+We illustrate how an MDP planning problem with constraints can be solved in Python. We follow the same example as the corresponding [Java example](Examples%20in%20Java#solving-mdps-with-constraints). First it is required to connect to the Java server:
+
+```
+ToolboxServer.connect()
+```
+
+Once the connection got established we can obtain a problem instance for the advertising domain with 2 agents and 10 sequential decisions.
+
+```
+num_agents = 2
+num_decisions = 10
+instance = InstanceGenerator.get_advertising_instance(num_agents, num_decisions)
+```
+
+After generating the instance it is time to solve the instance using one of the algorithms in the toolbox. The code fragment below initializes an algorithm which uses the linear program for CMDPs. It obtains a solution by calling the solve method of the algorithm. After solving the code prints the expected reward of the solution.
+
+```
+expected_reward = ConstrainedMDPFiniteHorizon.solve(instance)
+print("Expected reward:", expected_reward)
+```
+Finally, the computed solution can be evaluated through simulation. The code fragment below initializes a simulation environment using the CMDPSimulator class. Using this simulator it executes 1000 simulation runs and it prints the mean reward obtained in these simulation runs. In addition to mean reward the simulator also provides methods to obtain the expected resource consumptions (cost) and estimations of the constraint violation probabilities.
+
+```
+sim = CMDPSimulator(instance)
+mean_reward = sim.run(1000)
+print("Mean reward:", mean_reward)
+```
+
+Once we are ready we don't need the server connection anymore, and therefore we disconnect.
+
+```
+ToolboxServer.disconnect()
+```
+
 
 # Solving POMDP with constraints
 
