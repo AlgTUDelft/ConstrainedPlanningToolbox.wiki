@@ -1,4 +1,4 @@
-The java source code of the toolbox provides several classes to model MDPs and POMDPs. In both cases it is possible to define additional cost functions which can be used in constraints. The figure illustrates the inheritance structure of the classes, which we further discuss below.
+The java source code of the toolbox provides several classes to model MDPs and POMDPs. In both cases it is possible to define additional cost functions which can be used in constraints. The figure illustrates the inheritance structure of the classes, which we further discuss below. The [java example page](Examples%20in%20Java) provides additional examples in which show how the objects can be initialized.
 
 ![Inheritance structure of classes](https://github.com/erwinwalraven/ConstrainedPlanningToolbox/blob/master/images/inheritance.png)
 
