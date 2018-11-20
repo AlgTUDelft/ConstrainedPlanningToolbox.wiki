@@ -18,4 +18,4 @@
 
 [Contributors](Contributors)
 
-[Contact](Contact)
+[Contact](Contributors#contact-details)
