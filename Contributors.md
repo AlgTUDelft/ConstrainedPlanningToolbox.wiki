@@ -5,14 +5,19 @@ The following people have contributed to the development of this toolbox and to 
 * [Mathijs de Weerdt](https://www.tudelft.nl/ewi/over-de-faculteit/afdelingen/software-technology/algorithmics/people/mdeweerdt/)<br>Delft University of Technology, The Netherlands<br>
 * [Matthijs Spaan](http://www.st.ewi.tudelft.nl/mtjspaan/)<br>Delft University of Technology, The Netherlands<br>
 
+
+
+# How to contribute
+
+We invite other researchers to contribute to the development of the toolbox. In particular, we are interested in implementations of additional algorithms and problem domains. In case you would like to contribute, we prefer to receive the code through a pull request. However, it is recommended to contact us first to discuss additional details regarding the source code that you would like to contribute. Our contact details can be found below.
+
+
+
 # Contact details
 
 Feel free to contact us in case you have questions or other remarks related to the toolbox. Contact details can be found on our homepages. Main point of contact: Frits de Nijs.
 
 
-# How to contribute
-
-describe our policy regarding new additions
 
 
 
