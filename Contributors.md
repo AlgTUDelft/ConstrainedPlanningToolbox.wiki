@@ -15,7 +15,7 @@ We invite other researchers to contribute to the development of the toolbox. In 
 
 # Contact details
 
-Feel free to contact us in case you have questions or other remarks related to the toolbox. Main point of contact for the software: [Frits de Nijs](https://research.monash.edu/en/persons/frits-de-nijs). Main point of contact for general inquiries about our constrained planning research: [Mathijs de Weerdt](https://www.tudelft.nl/ewi/over-de-faculteit/afdelingen/software-technology/algorithmics/people/mathijs-de-weerdt/). Contact details can be found on our homepages.
+Feel free to contact us in case you have questions or other remarks related to the toolbox. Main point of contact for the software: [Frits de Nijs](https://research.monash.edu/en/persons/frits-de-nijs). Main point of contact for general inquiries about our constrained planning research at Delft University of Technology: [Mathijs de Weerdt](https://www.tudelft.nl/ewi/over-de-faculteit/afdelingen/software-technology/algorithmics/people/mathijs-de-weerdt/). Contact details can be found on our homepages.
 
 
 
