@@ -71,6 +71,7 @@ try {
     alg.setInstance(instance);
 } catch (UnsupportedInstanceException e) {
     e.printStackTrace();
+    System.exit(0);
 }	
 POMDPSolutionFinite[] solution = alg.solve();
 				
