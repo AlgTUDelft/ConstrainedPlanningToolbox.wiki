@@ -24,8 +24,7 @@ The toolbox provides two simulators which can be used to simulate agent policies
 
 **Available statistics:**
 * Mean total reward of the agents, `getMeanReward()`
-* Mean total cost of the agents, `getMeanCost()`
-* Standard deviation of the total reward of the agents, `getStdReward()`
-* Standard deviation of the total cost of the agents, `getStdCost()`
-
+* Mean total consumption of resource k, measured over all time steps, `getMeanTotalCost(k)`
+* Mean instantaneous consumption of resource k at time t, `getMeanInstantaneousCost(k,t)`
+* Empirical estimate of probability that limit of resource k is exceeded, `getViolationProbabilityEstimateTotal(k)`. This statistic is only provided for problems with budget constraints.
 
