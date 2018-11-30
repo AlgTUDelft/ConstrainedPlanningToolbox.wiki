@@ -17,7 +17,7 @@ Algorithms for Markov Decision Processes with constraints implement the CMDPAlgo
 ## Column generation
 The column generation algorithm is a conditional preallocation method which has been introduced by Yost and Washburn (2000). The algorithm iteratively generates policies and adds the corresponding columns to a linear program. The algorithm derives a probability distribution over deterministic policies using this linear program, which it eventually returns as a solution.
 
-**Class:** algorithms.mdp.colgen.ColGenFiniteHorizon
+**Class:** algorithms.mdp.colgen.ColGen
 
 **Supported constraints:** budget, instantaneous
 
@@ -35,7 +35,7 @@ The column generation algorithm is a conditional preallocation method which has 
 
 The linear program for Constrained MDPs defines a stochastic policy which represents a conditional preallocation. The algorithm itself only initializes the linear program, and derives the stochastic policy from the solution after solving the linear program. More information about linear programs for Constrained MDPs can be found in a book by Altman (1999).
 
-**Class:** algorithms.mdp.constrainedmdp.ConstrainedMDPFiniteHorizon
+**Class:** algorithms.mdp.constrainedmdp.ConstrainedMDP
 
 **Supported constraints:** budget, instantaneous
 
@@ -52,7 +52,7 @@ The linear program for Constrained MDPs defines a stochastic policy which repres
 
 The deterministic preallocation algorithm in the toolbox uses the same linear program as discussed above, except that it introduces additional binary variables to enforce that resource constraints are never violated. Similar variables have been used in algorithms by Wu and Durfee (2010) and De Nijs et al. (2018).
 
-**Class:** algorithms.mdp.deterministicpreallocation.DPFiniteHorizon
+**Class:** algorithms.mdp.deterministicpreallocation.DeterministicPreallocation
 
 **Supported constraints:** budget, instantaneous
 
