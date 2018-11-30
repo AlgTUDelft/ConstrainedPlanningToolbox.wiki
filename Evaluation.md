@@ -6,7 +6,7 @@ The toolbox provides two simulators which can be used to simulate agent policies
 
 **Class:** evaluation.CMDPSimulator
 
-**Input:** CMDPInstance and a MDPSolution
+**Input:** CMDPInstance and MDPSolution
 
 **Available statistics:**
 * Mean total reward of the agents, `getMeanReward()`
@@ -20,7 +20,7 @@ The toolbox provides two simulators which can be used to simulate agent policies
 
 **Class:** evaluation.CPOMDPSimulator
 
-**Input:** CPOMDPInstance and a POMDPSolution
+**Input:** CPOMDPInstance and POMDPSolution
 
 **Available statistics:**
 * Mean total reward of the agents, `getMeanReward()`
