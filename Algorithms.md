@@ -84,7 +84,7 @@ The dynamic constraint relaxation algorithm proposed by De Nijs et al. (2017) is
 
 
 # Algorithms for Partially Observable Markov Decision Processes
-Algorithms for Partially Observable Markov Decision Processes with constraints implement the CPOMDPAlgorithmFiniteHorizon interface. This interface provides a general skeleton which ensures that the input and output format of the algorithms is consistent. Each algorithm takes a CPOMDPInstance object as an input, and returns a CPOMDPSolution object. This structure is depicted in the figure below. More information about instance objects is available [here](Domains), and more information about solution objects can be found [here](Solutions).
+Algorithms for Partially Observable Markov Decision Processes with constraints implement the CPOMDPAlgorithm interface. This interface provides a general skeleton which ensures that the input and output format of the algorithms is consistent. Each algorithm takes a CPOMDPInstance object as an input, and returns a CPOMDPSolution object. This structure is depicted in the figure below. More information about instance objects is available [here](Domains), and more information about solution objects can be found [here](Solutions).
 
 ![Solve POMDP with resource constraints](https://github.com/erwinwalraven/ConstrainedPlanningToolbox/blob/master/images/algorithm_pomdp.png)
 
