@@ -21,30 +21,27 @@ CMDPInstance instance = generator.getInstance(nAgents, nDecisions);
 After generating the instance it is time to solve the instance using one of the algorithms in the toolbox. The code fragment below initializes an algorithm which uses the linear program for CMDPs. After that, it sets the problem instance generated previously by calling the setInstance method. Finally, it obtains a solution by calling the solve method of the algorithm.
 
 ```
-CMDPAlgorithmFiniteHorizon alg = new ConstrainedMDPFiniteHorizon(lpSolver, rnd);
+CMDPAlgorithm alg = new ConstrainedMDP(lpSolver, rnd);
 try {
     alg.setInstance(instance);
 } catch (UnsupportedInstanceException e) {
     e.printStackTrace();
     System.exit(0);
 }
-MDPSolutionFinite[] solution = alg.solve();
+CMDPSolution solution = alg.solve();
 ```
 
 After computing a solution the resulting expected reward can be printed as illustrated below.
 
 ```
-double expectedReward = 0.0;
-for(int i=0; i<solution.length; i++) {
-    expectedReward += solution[i].getExpectedReward();
-}
+double expectedReward = solution.getExpectedReward();
 System.out.println("Expected reward: "+expectedReward);
 ```
 
-Finally, the computed solution can be evaluated through simulation. The code fragment below initializes a simulation environment using the CMDPSimulatorFiniteHorizon class. Using this simulator it executes 1000000 simulation runs and it prints the mean reward obtained in these simulation runs.
+Finally, the computed solution can be evaluated through simulation. The code fragment below initializes a simulation environment using the CMDPSimulator class. Using this simulator it executes 1000000 simulation runs and it prints the mean reward obtained in these simulation runs.
 
 ```
-CMDPSimulatorFiniteHorizon sim = new CMDPSimulatorFiniteHorizon(instance, solution, rnd);
+CMDPSimulator sim = new CMDPSimulator(instance, solution, rnd);
 sim.run(1000000);
 System.out.println("Mean reward: "+sim.getMeanReward());
 ```
@@ -73,15 +70,12 @@ try {
     e.printStackTrace();
     System.exit(0);
 }	
-POMDPSolutionFinite[] solution = alg.solve();
+POMDPSolution solution = alg.solve();
 				
-double expectedReward = 0.0;
-for(int i=0; i<solution.length; i++) {
-    expectedReward += solution[i].getExpectedReward();
-}
+double expectedReward = solution.getExpectedReward();
 System.out.println("Expected reward: "+expectedReward);
 		
-CPOMDPSimulatorFiniteHorizon sim = new CPOMDPSimulatorFiniteHorizon(instance, solution, rnd);
+CPOMDPSimulator sim = new CPOMDPSimulator(instance, solution, rnd);
 sim.run(1000000);
 System.out.println("Mean reward: "+sim.getMeanValue());
 System.out.println("Mean cost: "+sim.getMeanCost());
