@@ -1,6 +1,7 @@
 Solution objects represent the solution computed by a planning [algorithm](Algorithms), and they can be used by the agents to decide how to behave in an uncertain environment with limited resource availability. For example, a solution can be a policy describing the action to execute depending on the environment state. Other examples are collections of policies and finite-state controllers. The toolbox provides generic data structures which represent such solutions, and below we discuss them in more detail for both Markov Decision Processes and Partially Observable Markov Decision Processes.
 
 # Overview of solution representations
+**TODO:** update
 * [Set of MDP policies](Solutions#set-of-policies)
 * [Deterministic MDP policy](Solutions#deterministic-policy)
 * [Stochastic MDP policy](Solutions#stochastic-policy)
@@ -11,6 +12,12 @@ Solution objects represent the solution computed by a planning [algorithm](Algor
 
 
 # Solutions for Markov Decision Processes
+![Solution structure for MDPs](https://github.com/erwinwalraven/ConstrainedPlanningToolbox/blob/master/images/solution_structure_mdp.png)
+
+
+
+
+# Solutions for Markov Decision Processes (OLD)
 The solution corresponding to an agent is defined by an MDPSolutionFinite object, which provides a `getPolicy()` method that returns a policy that the agent should execute. We can distinguish two types of solutions, for which we provide an overview below.
 
 ![MDP solution](https://github.com/erwinwalraven/ConstrainedPlanningToolbox/blob/master/images/solution_mdp.png)
@@ -47,7 +54,7 @@ The getAction(t,s) method returns the action to be executed in state s at time t
 The getAction(t,s) method samples an action from the distribution represented by the stochastic policy, and it returns this action. Calling getAction(t,s) multiple times for the same t and s may give different actions due to the stochastic nature of the policy.
 
 
-# Solutions for Partially Observable Markov Decision Processes
+# Solutions for Partially Observable Markov Decision Processes (OLD)
 The solution corresponding to an agent is defined by an POMDPSolutionFinite object, which provides a `getPolicy()` method that returns a policy that the agent should execute. We can distinguish two types of solutions, for which we provide an overview below.
 
 
