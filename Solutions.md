@@ -12,7 +12,7 @@ A specific implementation of a CMDPSolution is provided by CMDPSolutionPolicyBas
 An MDPAgentSolutionPolicyBased object can be an individual policy or a set of policies with associated probabilities:
 
 * Individual policy: both MDPPolicyDeterministic and MDPPolicyStochastic implement the MDPAgentSolutionPolicyBased interface.
-* Set of policies: in this case it is possible to use an MDPPolicySet object, which implements the MDPAgentSolutionPolicyBased interface. An MDPPolicySet contains multiple policies, which can be either an MDPPolicyDeterministic or an MDPPolicyStochastic object.
+* Set of policies: in this case it is possible to use the MDPPolicySet class, which implements the MDPAgentSolutionPolicyBased interface. An MDPPolicySet object contains multiple policies, which can be either an MDPPolicyDeterministic or an MDPPolicyStochastic object.
 
 After solving a planning problem, the algorithm obtains individual policies or sets of policies for each agent. Finally, it creates an CMDPSolutionPolicyBased object, which is eventually returned. Below we provide a few additional details about deterministic and stochastic policies.
 
