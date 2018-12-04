@@ -28,6 +28,7 @@ The solution computed by a planning algorithm can be evaluated using a [simulato
 # Reading guide
 More detailed information about the specific steps can be found on the following pages:
 
+* [Installation instructions](Installation%20instructions)
 * [Domains and problem instances](Domains)
 * [Algorithms](Algorithms)
 * [Solutions](Solutions)
