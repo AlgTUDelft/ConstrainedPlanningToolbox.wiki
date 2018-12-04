@@ -24,5 +24,6 @@ The toolbox requires a (mixed-integer) linear programming solver for the executi
 For the built-in LP solver it is not required to install additional software. When starting the server it is sufficient to define 'simplex' as the LP solver. When running [examples](Examples%20in%20Java) directly in the java source, it is sufficient to instantiate an LPSolverSimplex object as the LPSolver. The built-in solver does not provide support for integer programming, and therefore it is not possible to use the [deterministic preallocation](Algorithms#deterministic-preallocation) algorithm combined with this solver.
 
 ## Gurobi
+For the commercial optimization software Gurobi we refer to the official [documentation](http://www.gurobi.com/documentation/). For Linux and Mac users it may be necessary to set the environment variables GUROBI_HOME, PATH and LD_LIBRARY_PATH in either the terminal, or the Eclipse run configuration. We refer to the [quick start guide](http://www.gurobi.com/documentation/8.1/quickstart_linux.pdf) for more details.
 
 ## LPSolve
