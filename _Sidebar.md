@@ -2,6 +2,8 @@
 
 [Getting started](Getting%20started)
 
+[Installation instructions](Installation%20instructions)
+
 [Domains](Domains)
 
 [Algorithms](Algorithms)
