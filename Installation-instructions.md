@@ -1,4 +1,4 @@
-This page contains installation instructions for both Java and Python users. Note that it is not necessary to perform all steps listed below.
+This page contains installation instructions for both Java and Python users. It also contains information about installing additional optimization software for solving (mixed-integer) linear programs.
 
 # Java users: import Maven project in Eclipse
 The toolbox comes as an Apache Maven project for Eclipse. In order to get started it is required to perform the following steps:
