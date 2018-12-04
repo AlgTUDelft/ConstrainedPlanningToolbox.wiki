@@ -2,9 +2,7 @@ For users of Python we provide additional source code which makes it possible to
 
 # Starting the server
 
-The Python client and Java server communicate using a client-server architecture. A full description of this architecture is provided [here](Client-server-architecture). Starting the server is straightforward: it only requires running the class executables.Server or the Server.jar file that is included in the archive. After starting the server, it waits until a client connects, after which it can process requests.
-
-**TODO:** explain how to run server with run scripts, link to installation instructions
+The Python client and Java server communicate using a client-server architecture. A full description of this architecture is provided [here](Client-server-architecture). Starting the server is straightforward: it only requires running the class executables.Server or the Server.jar file that is included in the archive. After starting the server, it waits until a client connects, after which it can process requests. More information is available in the [installation instructions](Installation%20instructions).
 
 # Solving MDPs with constraints
 We illustrate how an MDP planning problem with constraints can be solved in Python. We follow the same example as the corresponding [Java example](Examples%20in%20Java#solving-mdps-with-constraints). The Python code can be found in TestCMDP.py. First it is required to connect to the Java server:
