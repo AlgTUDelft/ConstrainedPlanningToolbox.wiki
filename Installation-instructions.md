@@ -18,7 +18,7 @@ When using Python it is required to run the java toolbox as a server. This can b
 
 More information about installing the LP solvers can be found in the next section.
 
-Running the Python code is straightforward. After starting the server (see above) the Python files can be executed directly. Example: python3 TestCMDP.py
+Running the Python code is straightforward. After starting the server (see above) the Python files can be executed directly. Example for Linux: python3 TestCMDP.py
 
 # Java and Python users: install optimization software
 The toolbox requires a (mixed-integer) linear programming solver for the execution of several algorithms. The toolbox provides a built-in LP solver which is suitable to get started without additional optimization software. For better performance it is recommended to install a separate solver. For this purpose the toolbox provides support for Gurobi and LPSolve. Below we provide an overview of the steps that need to be taken to install additional optimization software.
