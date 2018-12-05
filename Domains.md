@@ -6,7 +6,9 @@ A problem instance defines a constrained planning problem that can be solved by 
 
 A CMDPInstance object contains a CMDP model for each agent, and it defines the type of resource constraints with the associated resource limits. The CPOMDPInstance object defines the same properties for planning problems with partial observability. 
 
-Problem instances can be obtained using a CMDPInstanceGenerator or CPOMDPInstanceGenerator by calling the `getInstance(int numAgents, int numDecisions)` method, which returns the corresponding instance object. The number of decisions represents the horizon of the planning problem. For each included domain our toolbox provides a generator.
+Problem instances can be obtained using a CMDPInstanceGenerator or CPOMDPInstanceGenerator by calling the `getInstance(int numAgents, int numDecisions)` method, which returns the corresponding instance object. The number of decisions represents the horizon of the planning problem. For each included domain our toolbox provides a generator. 
+
+Important remark: the generators automatically set the resource limits, depending on the desired number of agents and the number of decisions. However, if these parameters are set too low, then it may be possible that the resource limits do not impose constraints on the behavior of the agents. For example, in some domains it is better to avoid resource consumption completely if only a few sequential decisions are made. As a general rule we recommend to set the parameters of the instance by exploring a few different options.
 
 ![Instance generator](https://github.com/erwinwalraven/ConstrainedPlanningToolbox/blob/master/images/instancegenerator.png)
 
