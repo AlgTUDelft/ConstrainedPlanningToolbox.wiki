@@ -75,7 +75,7 @@ The deterministic preallocation algorithm in the toolbox uses the same linear pr
 
 ## Dynamic relaxation
 
-The dynamic constraint relaxation algorithm proposed by De Nijs et al. (2017) is a hybrid algorithm that bridges the gap between conditional preallocation methods and deterministic preallocation methods. Rather than enforcing that resource constraints are respected at all times, the algorithm computes a solution for which the resource constraint violation probability is (empirically) bounded by a given parameter alpha. The algorithm uses either Column Generation or the CMDP linear program as a subroutine, which have been discussed above.
+The dynamic constraint relaxation algorithm proposed by De Nijs et al. (2017) is a hybrid algorithm that bridges the gap between conditional preallocation methods and deterministic preallocation methods. Rather than enforcing that resource constraints are respected at all times, the algorithm computes a solution for which the resource constraint violation probability is (empirically) bounded by a given parameter alpha. The algorithm uses either Column Generation or the CMDP linear program as a subroutine, which have been discussed above. These algorithms need to be provided as the first argument of the DynamicRelaxation constructor. This is illustrated in the [example](Examples%20in%20Java) java file.
 
 **Class:** algorithms.mdp.dynamicrelaxation.DynamicRelaxation
 
