@@ -2,8 +2,10 @@ The toolbox has been implemented in Java, and it is therefore recommended to imp
 
 ![Architecture overview](https://github.com/erwinwalraven/ConstrainedPlanningToolbox/blob/master/images/clientserver.png)
 
+
 # Starting the server
-The toolbox server can be started by running the file executables.Server, which waits for clients that connect on port 8080.
+The toolbox server can be started by running the class executables.Server or the Server.jar file that is included in the toolbox. More information is available [here](Installation%20instructions#python-users-starting-server-and-running-code).
+
 
 # Overview of requests
 A request is represented by a string, and the server responds to a request by sending a response string. Below we give an overview of the requests that can be handled by the server.
