@@ -13,6 +13,7 @@ Algorithms for Markov Decision Processes with constraints implement the CMDPAlgo
 
 ![Solve MDP with resource constraints](https://github.com/erwinwalraven/ConstrainedPlanningToolbox/blob/master/images/algorithm_mdp.png)
 
+In the overview below we list the MDP algorithms that are available in the toolbox. Parameters of algorithms have to be defined in the code. Other settings can be changed in the CONFIG file.
 
 ## Column generation
 The column generation algorithm is a conditional preallocation method which has been introduced by Yost and Washburn (2000). The algorithm iteratively generates policies and adds the corresponding columns to a linear program. The algorithm derives a probability distribution over deterministic policies using this linear program, which it eventually returns as a solution.
@@ -24,6 +25,8 @@ The column generation algorithm is a conditional preallocation method which has 
 **Number of agents:** n
 
 **Parameters:** none
+
+**Settings in config file:** tolerance that is used to determine whether dual prices converge, time limit
 
 **Solution returned:** probability distribution over deterministic policies
 
@@ -43,6 +46,8 @@ The linear program for Constrained MDPs defines a stochastic policy which repres
 
 **Parameters:** none
 
+**Settings in config file:** none
+
 **Solution returned:** stochastic policy
 
 **Literature:** Altman, E. (1999). Constrained Markov Decision Processes. CRC Press.
@@ -59,6 +64,8 @@ The deterministic preallocation algorithm in the toolbox uses the same linear pr
 **Number of agents:** n
 
 **Parameters:** none
+
+**Settings in config file:** none
 
 **Solution returned:** stochastic policy
 
@@ -78,6 +85,8 @@ The dynamic constraint relaxation algorithm proposed by De Nijs et al. (2017) is
 
 **Parameters:** tolerance on constraint violation probability (alpha), factor used for constraint relaxation (beta)
 
+**Settings in config file:** tolerance to determine whether resource limits have stabilized during constraint relaxation, time limit
+
 **Solution returned:** probability distribution over deterministic policies (with column generation), stochastic policy (with CMDP linear program)
 
 **Literature:** De Nijs, F., Walraven, E., De Weerdt, M. M., & Spaan, M. T. J. (2017). Bounding the Probability of Resource Constraint Violations in Multi-Agent MDPs. In Proceedings of the 31st AAAI Conference on Artificial Intelligence (pp. 3562–3568).
@@ -88,6 +97,8 @@ Algorithms for Partially Observable Markov Decision Processes with constraints i
 
 ![Solve POMDP with resource constraints](https://github.com/erwinwalraven/ConstrainedPlanningToolbox/blob/master/images/algorithm_pomdp.png)
 
+In the overview below we list the MDP algorithms that are available in the toolbox. Parameters of algorithms have to be defined in the code. Other settings can be changed in the CONFIG file.
+
 ## CGCP
 The Column Generation algorithm for Constrained POMDPs (CGCP) proposed by Walraven and Spaan (2018) enhances the scalability of the original column generation algorithm by integrating tailored approximate POMDP algorithms. The algorithm uses point-based value iteration to generate the policies, and these policies are converted to a finite state controller before the corresponding column is added to the linear program. Similar to the MDP variant of the algorithm, which we discussed above, CGCP derives a probability distribution over policies from the linear program, which it returns as a solution.
 
@@ -97,7 +108,9 @@ The Column Generation algorithm for Constrained POMDPs (CGCP) proposed by Walrav
 
 **Number of agents:** n
 
-**Parameters in config file:** time limit subproblem solver, amount of time by which time limit subproblem solver is increased upon convergence, minimum number of iterations required with an objective increase before increasing time limit subproblem solver
+**Parameters:** none
+
+**Settings in config file:** time limit subproblem solver, amount of time by which time limit subproblem solver is increased upon convergence, minimum number of iterations required with an objective increase before increasing time limit subproblem solver, time limit
 
 **Solution returned:** probability distribution over deterministic policies
 
@@ -113,7 +126,9 @@ The Constrained Approximate Linear Programming (CALP) algorithm by Poupart et al
 
 **Number of agents:** 1
 
-**Parameters in config file:** maximum number of new beliefs added in an iteration, maximum number of iterations, tolerance on reachability probability for the belief search
+**Parameters:** none
+
+**Settings in config file:** maximum number of new beliefs added in an iteration, maximum number of iterations, tolerance on reachability probability for the belief search, time limit
 
 **Solution returned:** stochastic finite state controller
 
