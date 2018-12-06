@@ -23,7 +23,7 @@ The column generation algorithm is a conditional preallocation method which has 
 
 **Number of agents:** n
 
-**Parameters:** tolerance which is used to determine whether the dual prices of the linear program have converged
+**Parameters:** none
 
 **Solution returned:** probability distribution over deterministic policies
 
@@ -97,7 +97,7 @@ The Column Generation algorithm for Constrained POMDPs (CGCP) proposed by Walrav
 
 **Number of agents:** n
 
-**Parameters:** tolerance which is used to determine whether the dual prices of the linear program have converged, time limit subproblem solver, amount of time by which time limit subproblem solver is increased upon convergence, minimum number of iterations required with an objective increase before increasing time limit subproblem solver
+**Parameters in config file:** time limit subproblem solver, amount of time by which time limit subproblem solver is increased upon convergence, minimum number of iterations required with an objective increase before increasing time limit subproblem solver
 
 **Solution returned:** probability distribution over deterministic policies
 
@@ -113,7 +113,7 @@ The Constrained Approximate Linear Programming (CALP) algorithm by Poupart et al
 
 **Number of agents:** 1
 
-**Parameters:** maximum number of new beliefs added in an iteration, maximum number of iterations, tolerance on reachability probability for the belief search
+**Parameters in config file:** maximum number of new beliefs added in an iteration, maximum number of iterations, tolerance on reachability probability for the belief search
 
 **Solution returned:** stochastic finite state controller
 
