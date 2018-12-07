@@ -10,6 +10,14 @@ The toolbox comes as an Apache Maven project for Eclipse. In order to get starte
 5. If you get compilation errors: make sure that the compiler compliance level has been set correctly in the project settings
 
 
+# Java users: generating executable jar files
+The Eclipse project can be used to create executable jar files for the example code and the server. This can be done by executing the package command of Maven, which builds the project and stores the executable jar files in the target directory. Example command for linux: mvn package. The following files are created:
+* Server.jar: executable which runs the server that is required for Python users
+* TestCMDP.jar: executable which runs the example code for MDPs
+* TestCPOMDP.jar: executable which runs the example code for POMDPs
+* ToyExamples.jar: executable which runs the example with user-defined domains
+
+
 # Python users: starting server and running code
 When using Python it is required to run the java toolbox as a server. This can be done in two different ways:
 
