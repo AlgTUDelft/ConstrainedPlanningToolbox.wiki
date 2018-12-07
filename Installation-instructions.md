@@ -12,16 +12,18 @@ The toolbox comes as an Apache Maven project for Eclipse. In order to get starte
 
 # Java users: generating executable jar files
 The Eclipse project can be used to create executable jar files for the example code and the server. This can be done by executing the package command of Maven, which builds the project and stores the executable jar files in the target directory. Example command for linux: mvn package. The following files are created:
+
 * Server.jar: executable which runs the server that is required for Python users
 * TestCMDP.jar: executable which runs the example code for MDPs
 * TestCPOMDP.jar: executable which runs the example code for POMDPs
 * ToyExamples.jar: executable which runs the example with user-defined domains
 
+The server jar file is also available as part of the [release](https://github.com/AlgTUDelft/ConstrainedPlanningToolbox/releases) of the toolbox.
 
 # Python users: starting server and running code
 When using Python it is required to run the java toolbox as a server. This can be done in two different ways:
 
-* Execute the start_server script in the server directory of the repository. Prior to executing the script you have to move Server.jar to this directory. More information can be found in the README file in this directory.
+* Execute the start_server script in the server directory of the repository. Prior to executing the script you have to move Server.jar to this directory. The Server.jar file can be generated as described above, or it can be downloaded from the [release](https://github.com/AlgTUDelft/ConstrainedPlanningToolbox/releases) page. More information can be found in the README file in this directory.
 * After importing the project in Eclipse, you can start the server by executing the executables.Server class. In the program arguments you have to provide the following arguments: port, lpsolver, verbose, clientdir. port is the port where the server waits for a connection. By default the Python client tries to connect to port 8080, so it is recommended to use that port. lpsolver is the name of the LP solver to use (gurobi, lpsolve or simplex). verbose indicates whether algorithms should print output (true or false). clientdir is the full path of the client directory
 
 More information about installing the LP solvers can be found in the next section.
