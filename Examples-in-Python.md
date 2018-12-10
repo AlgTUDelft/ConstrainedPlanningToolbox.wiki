@@ -141,9 +141,12 @@ ToolboxServer.disconnect()
 ```
 
 # Dumping computed solutions to files
-After solving an instance it is possible to store the solution in a file. This makes it possible to simulate the solution later, without solving the instance again. There are two commands which inform the server that a solution should be written or loaded. The write command shown below can be called after solving an instance. The read command can be executed to load an existing solution from a file. In order to simulate the solution, it is required that the CMDPSimulator or CPOMDPSimulator is instantiated with the corresponding instance. This is entirely the responsibility of the programmer. Simulating an instance after loading a solution that does not match leads to simulation results that cannot be used.
+After solving an instance it is possible to store the solution in a file. This makes it possible to simulate the solution later, without solving the instance again. There are two commands which inform the server that a solution should be written or loaded. The write command shown below can be called after solving an instance. The read command can be executed to load an existing solution from a file.
 
 ```
 SolutionManager.writeCMDPSolution("solution.out")
 SolutionManager.readCMDPSolution("solution.out")
 ```
+
+In order to simulate the solution, it is required that the CMDPSimulator or CPOMDPSimulator is instantiated with the corresponding instance. This is entirely the responsibility of the programmer. Simulating an instance after loading a solution that does not match leads to simulation results that cannot be used.
+
