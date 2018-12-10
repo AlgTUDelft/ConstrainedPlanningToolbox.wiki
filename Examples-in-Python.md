@@ -140,7 +140,7 @@ print("Expected reward:", expected_reward)
 ToolboxServer.disconnect()
 ```
 
-# Dumping computed solutions to files
+# Writing a solution to a file
 After solving an instance it is possible to store the solution in a file. This makes it possible to simulate the solution later, without solving the instance again. There are two commands which inform the server that a solution should be written or loaded. The write command shown below can be called after solving an instance. The read command can be executed to load an existing solution from a file.
 
 ```
