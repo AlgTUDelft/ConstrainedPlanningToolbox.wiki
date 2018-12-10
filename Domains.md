@@ -23,6 +23,9 @@ Several domains have been integrated in the toolbox already. A brief description
 * [WebAd](Domains#webad)
 * [Condition-based maintenance](Domains#condition-based-maintenance)
 
+In the domain descriptions we refer to two types of resource constraints. Budget constraints can be used for non-renewable resources that can be used across all time steps. For example, these constraints are suitable for problems in which actions require a money investment while only a finite money budget is available during plan execution. Instantaneous constraints can be used for resources which are renewable, such as a hammer that can be used during every time step. In this case the usage of a hammer does not affects its availability in subsequent time steps.
+
+
 ## Online advertising
 Online advertising involves presenting advertisements to users that browse the internet in such a way that they become interested in, e.g., buying a product in a webshop. If there is only a limited amount of money available for advertising, then it is required to decide how this budget is spent in order to maximize revenue. Each user browsing on the internet is modeled as a Markov Decision Process in which states represent the level of interest of the user and actions represent the advertisements that can be shown to the user. Each action has cost associated with it, corresponding to the amount of money that is required to show the advertisement. The global budget imposes a constraint on the advertisements that can be shown to the users.
 
