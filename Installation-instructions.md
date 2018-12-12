@@ -18,7 +18,7 @@ The Eclipse project can be used to create executable jar files for the example c
 * TestCPOMDP.jar: executable which runs the example code for POMDPs
 * ToyExamples.jar: executable which runs the example with user-defined domains
 
-The server jar file is also available as part of the [release](https://github.com/AlgTUDelft/ConstrainedPlanningToolbox/releases) of the toolbox.
+The jar files are also available as part of the [release](https://github.com/AlgTUDelft/ConstrainedPlanningToolbox/releases) of the toolbox.
 
 # Python users: starting server and running code
 When using Python it is required to run the java toolbox as a server. This can be done in two different ways:
