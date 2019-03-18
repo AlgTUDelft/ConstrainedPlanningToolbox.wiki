@@ -7,6 +7,7 @@ The toolbox provides a collection of algorithms for Markov Decision Processes an
 * [Dynamic relaxation](Algorithms#dynamic-relaxation) (De Nijs et al, 2017)
 * [CGCP](Algorithms#cgcp) (Walraven and Spaan, 2018)
 * [CALP](Algorithms#calp) (Poupart et al, 2015)
+* [CC-POMCP](Algorithms#cc-pomcp) (Lee et al, 2018)
 
 # Algorithms for Markov Decision Processes
 Algorithms for Markov Decision Processes with constraints implement the CMDPAlgorithm interface. This interface provides a general skeleton which ensures that the input and output format of the algorithms is consistent. Each algorithm takes a CMDPInstance object as an input, and returns a CMDPSolution object. This structure is depicted in the figure below. More information about instance objects and the type of constraints is available [here](Domains), and more information about solution objects can be found [here](Solutions).
@@ -133,6 +134,24 @@ The Constrained Approximate Linear Programming (CALP) algorithm by Poupart et al
 **Solution returned:** stochastic finite state controller
 
 **Literature:** Poupart, P., Malhotra, A., Pei, P., Kim, K.E., Goh, B., & Bowling, M. (2015). Approximate Linear Programming for Constrained Partially Observable Markov Decision Processes. In Proceedings of the 29th AAAI Conference on Artificial Intelligence (pp. 3342–3348).
+
+
+## CC-POMCP
+The Cost-Constrained POMCP (CC-POMCP) algorithm by Lee et al. (2018) is an online algorithm which performs Monte-Carlo Tree Search to choose actions that do not violate a budget constraint in expectation. The algorithm is an adapted version of the standard POMCP algorithm for unconstrained POMDPs. The solution object returned by the algorithm performs online search upon calling the getActions method. The algorithm in the toolbox considers a finite horizon, whereas the original version of the algorithm in the paper is infinite horizon.
+
+**Class:** algorithms.pomdp.ccpomcp.CCPOMCP
+
+**Supported constraints:** budget
+
+**Number of agents:** 1
+
+**Parameters:** parameter to multiply exploration bonus (k), number of iterations of the online search (iter), scalar for alpha learning rate (alphaScalar). The actual alpha_n used by the search procedure is defined as alphaScalar*(1/n), where n is the iteration number of the search.
+
+**Settings in config file:** none
+
+**Solution returned:** solution object which performs online search
+
+**Literature:** Lee, J., Kim, G., Poupart, P., & Kim, K. (2018). Monte-Carlo Tree Search for Constrained POMDPs. In Advances in Neural Information Processing Systems (pp. 7934–7943).
 
 
 # Create your own algorithm
