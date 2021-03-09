@@ -4,6 +4,6 @@ The toolbox provides a collection of models, algorithms and tools that can be us
 
 More mathematical details about the models and an overview of algorithms can be found in the accompanying survey:
 
-> Frits de Nijs, Erwin Walraven, Mathijs M. de Weerdt, and Matthijs T. J. Spaan. "Constrained Multiagent Markov Decision Processes: a Taxonomy of Problems and Algorithms". Journal of Artificial Intelligence Research X (2020): XXX-XXX.
+> Frits de Nijs, Erwin Walraven, Mathijs M. de Weerdt, and Matthijs T. J. Spaan. "[Constrained Multiagent Markov Decision Processes: a Taxonomy of Problems and Algorithms](https://jair.org/index.php/jair/article/view/12233)". Journal of Artificial Intelligence Research 70 (2021): 955-1001.
 
 This wiki provides all the information that you need to [get started](Getting%20started) with constrained multi-agent planning under uncertainty. Furthermore, we encourage others to [contribute](Contributors-and-contact-details#how-to-contribute) to the toolbox by submitting additional algorithms and additional problem domains. When citing this toolbox in academic work, we encourage you to cite the aforementioned survey.
